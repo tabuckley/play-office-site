@@ -11,11 +11,10 @@
 
 <nav>
   <div class="nav-pills">
-    <a href="index.html" class="active">About</a>
-    <a href="#equipment">Equipment</a>
-    <a href="#workshops">Workshops</a>
-    <a href="#resonate">Resonate</a>
-    <a href="blog.html">Blog</a>
+    <a href="#equipment" class="active">Studio</a>
+    <a href="artists.html">Artists</a>
+    <a href="events.html">Programme</a>
+    <a href="blog.html">Journal</a>
     <a href="#visit">Visit</a>
   </div>
   <a class="nav-brand" href="index.html"><img src="logo.gif" alt="Play Office" class="nav-logo"></a>
@@ -24,185 +23,198 @@
 <main>
 
 <!-- ─── HERO ─── -->
-<section class="hero-new" id="home">
-  <video class="hero-video-bg" autoplay muted loop playsinline>
-    <source src="sizzle.mp4" type="video/mp4">
-  </video>
-  <div class="hero-glyphs" aria-hidden="true">
-    <img src="glyph-play.svg" alt="" class="hero-glyph">
-    <img src="glyph-clover.png" alt="" class="hero-glyph">
-    <img src="glyph-blob.png" alt="" class="hero-glyph">
-    <img src="glyph-star.png" alt="" class="hero-glyph">
+<section class="hero-grid container-wide" id="home">
+  <div class="hero-navy" tabindex="0">
+    <h1>Portsmouth&rsquo;s accessible technology lab and art studio.</h1>
   </div>
-  <div class="hero-text">
-    <h1>Creative technology,<br>shared.</h1>
-  </div>
+  <figure class="hero-photo">
+    <video autoplay muted loop playsinline aria-label="Play Office sizzle reel">
+      <source src="sizzle.mp4" type="video/mp4">
+    </video>
+  </figure>
 </section>
 
-<!-- ─── BORROW / LEARN / MAKE / MEET ─── -->
-<section id="what-we-do" aria-label="What you can do at Play Office">
-  <div class="blmm">
-    <a class="blmm-item" href="#equipment">
-      <span class="blmm-word">BORROW</span>
-      <span class="blmm-desc">creative technology without buying expensive kit.</span>
-    </a>
-    <a class="blmm-item" href="#workshops">
-      <span class="blmm-word">LEARN</span>
-      <span class="blmm-desc">XR, projection, sound, 3D capture and digital storytelling through hands-on workshops.</span>
-    </a>
-    <a class="blmm-item" href="#resonate">
-      <span class="blmm-word">MAKE</span>
-      <span class="blmm-desc">new artworks, tests, prototypes, exhibitions and public experiments.</span>
-    </a>
-    <a class="blmm-item" href="#visit">
-      <span class="blmm-word">MEET</span>
-      <span class="blmm-desc">artists, communities, technologists and cultural partners.</span>
-    </a>
+<!-- ─── NEXT EVENT ─── -->
+<section class="event-strip container-wide">
+  <div class="es-meta"><span class="es-date">22 Aug 2026</span><span class="es-tag">Next event</span></div>
+  <div class="es-card">
+    <div class="es-ph"><img src="images/photography/tech-vr-projection.jpg" alt=""></div>
+    <div>
+      <div class="es-title">A Bit Boxy &mdash; Owain Davis</div>
+      <div class="es-desc">See upcoming events on Eventbrite for full details.</div>
+    </div>
+  </div>
+  <a href="https://www.eventbrite.co.uk/o/play-office-portsmouth" target="_blank" rel="noopener" class="btn btn-filled" style="margin-left:auto;">Book now</a>
+</section>
+
+<!-- ─── WHAT WE DO ─── -->
+<section class="offer" aria-label="What you can do at Play Office">
+  <div class="container-wide">
+    <div class="offer-grid">
+      <a class="offer-item" href="#equipment">
+        <span class="offer-glyph" aria-hidden="true"></span>
+        <div class="offer-text">
+          <div class="offer-word">Kit library</div>
+          <div class="offer-swap offer-short"><div><p class="offer-desc">Free to hire &mdash; XR, projection, sound and 3D capture.</p></div></div>
+          <div class="offer-swap offer-full"><div>
+            <p class="offer-desc">Borrow equipment for free to explore projection, VR and interactive art through our partnership with Share Portsmouth's Library of things.</p>
+            <p class="offer-desc offer-stat">So far we've saved Portsmouth over &pound;2000 by giving people access to XR for free!</p>
+          </div></div>
+        </div>
+      </a>
+      <a class="offer-item" href="#resonate">
+        <span class="offer-glyph" aria-hidden="true"></span>
+        <div class="offer-text">
+          <div class="offer-word">Resonate</div>
+          <div class="offer-swap offer-short"><div><p class="offer-desc">Paid artist development, mentoring and international exchange.</p></div></div>
+          <div class="offer-swap offer-full"><div>
+            <p class="offer-desc">Paid artist development, mentoring and international exchange.</p>
+            <p class="offer-desc offer-stat">12 artists so far, &pound;30,000 paid in artist fees, work shown in 5 countries.</p>
+          </div></div>
+        </div>
+      </a>
+      <a class="offer-item" href="#visit">
+        <span class="offer-glyph" aria-hidden="true"></span>
+        <div class="offer-text">
+          <div class="offer-word">Access</div>
+          <div class="offer-swap offer-short"><div><p class="offer-desc">Free studio space &mdash; come and work alongside other artists.</p></div></div>
+          <div class="offer-swap offer-full"><div>
+            <p class="offer-desc">Free studio space &mdash; come and work alongside other artists.</p>
+          </div></div>
+        </div>
+      </a>
+      <a class="offer-item" href="#workshops">
+        <span class="offer-glyph" aria-hidden="true"></span>
+        <div class="offer-text">
+          <div class="offer-word">Workshops</div>
+          <div class="offer-swap offer-short"><div><p class="offer-desc">Hands-on sessions in XR, projection and sound.</p></div></div>
+          <div class="offer-swap offer-full"><div>
+            <p class="offer-desc">Hands-on sessions in XR, projection and sound.</p>
+            <p class="offer-desc offer-stat">356 people across 13 events &mdash; &pound;16,200 of workshops, free to the public.</p>
+          </div></div>
+        </div>
+      </a>
+    </div>
   </div>
 </section>
 
 <!-- ─── EQUIPMENT LIBRARY ─── -->
-<section class="section section-dark" id="equipment">
-  <div class="section-inner">
-    <div class="section-label-row">
-      <span class="label">Equipment library</span>
-      <span class="year">2025</span>
+<section class="section section-dark section-wide equip-poster-section container-wide" id="equipment">
+  <div class="equip-eyebrow">
+    <div class="section-glyph-head" style="margin-bottom:0;">
+      <img class="section-glyph equip-eyebrow-glyph" src="glyph-star.png" alt="">
+      <span class="equip-eyebrow-label">Equipment library</span>
     </div>
-    <h2 class="dark-heading">Borrow creative technology for free.</h2>
-    <p class="dark-body" style="max-width:580px;margin-bottom:0;">Play Office&rsquo;s equipment library helps artists, students and community groups test ideas without buying expensive kit. Through our partnership with Share Portsmouth and the Library of Things, people can access tools for VR, projection, sound, sensors, 3D capture and immersive media.</p>
+    <span class="equip-eyebrow-meta">&pound;2,120 saved &middot; 0.3t carbon</span>
+  </div>
 
-    <div class="shelf" role="list">
-      <div class="shelf-item" role="listitem" tabindex="0">
-        <span class="shelf-label">VR</span>
-        <span class="shelf-desc">Meta Quest headsets for immersive experiences and 3D spatial design.</span>
-      </div>
-      <div class="shelf-item" role="listitem" tabindex="0">
-        <span class="shelf-label">Projection</span>
-        <span class="shelf-desc">Portable projectors for mapping, installation and live performance.</span>
-      </div>
-      <div class="shelf-item" role="listitem" tabindex="0">
-        <span class="shelf-label">Sound</span>
-        <span class="shelf-desc">Field recorders, microphones, mixers and speakers for audio work.</span>
-      </div>
-      <div class="shelf-item" role="listitem" tabindex="0">
-        <span class="shelf-label">Sensors</span>
-        <span class="shelf-desc">Kinect, motion capture and environmental sensing tools.</span>
-      </div>
-      <div class="shelf-item" role="listitem" tabindex="0">
-        <span class="shelf-label">3D Capture</span>
-        <span class="shelf-desc">Photogrammetry rigs and LiDAR scanning for 3D digitisation.</span>
-      </div>
-      <div class="shelf-item" role="listitem" tabindex="0">
-        <span class="shelf-label">Lighting</span>
-        <span class="shelf-desc">LED panels, gels and rigging for photography and installation.</span>
-      </div>
-      <div class="shelf-item" role="listitem" tabindex="0">
-        <span class="shelf-label">Creative Coding</span>
-        <span class="shelf-desc">Arduinos, Raspberry Pis and electronics for interactive work.</span>
-      </div>
-      <div class="shelf-item" role="listitem" tabindex="0">
-        <span class="shelf-label">Installation</span>
-        <span class="shelf-desc">Cables, stands, mounts and technical kit for gallery-ready work.</span>
-      </div>
+  <div class="equip-poster-row">
+    <figure class="equip-panel">
+      <img src="images/photography/studio-rgb-light.jpg" alt="RGB projection light spilling across the studio's brick archway.">
+      <figcaption><span>Try our</span> <strong>projection kit</strong></figcaption>
+    </figure>
+    <figure class="equip-panel">
+      <img src="images/photography/tech-vr-headset-closeup.jpg" alt="An attendee wearing a Meta Quest headset in close profile, mid-session in the studio.">
+      <figcaption><span>Try our</span> <strong>Meta Quest</strong></figcaption>
+    </figure>
+    <div class="equip-panel equip-panel-copy">
+      <h3>Borrow creative technology for free.</h3>
+      <p>Play Office&rsquo;s equipment library helps artists, students and community groups test ideas without buying expensive kit &mdash; VR, projection, sound, sensors, 3D capture and immersive media, free through our partnership with Share Portsmouth and the Library of Things.</p>
+      <a href="https://www.shareportsmouth.org.uk" target="_blank" rel="noopener" class="btn btn-white">Browse the collection &rarr;</a>
     </div>
-
-    <div class="shelf-data">
-      <span class="shelf-stat"><strong>&pound;2,120</strong> equipment purchases saved</span>
-      <span class="shelf-stat"><strong>0.3 tonnes</strong> carbon saved</span>
-    </div>
-    <a href="https://www.shareportsmouth.org.uk" target="_blank" rel="noopener" class="btn btn-white" style="margin-top:1.5rem;display:inline-block;">Browse the collection &rarr;</a>
   </div>
 </section>
 
 <!-- ─── WORKSHOPS ─── -->
-<section class="section" id="workshops">
-  <div class="section-inner">
-    <div class="section-label-row">
-      <span class="label">Workshops &amp; events</span>
-      <span class="year">2025</span>
+<section class="section section-wide" id="workshops">
+  <div class="container-wide">
+    <div class="section-glyph-head">
+      <img class="section-glyph" src="glyph-play.svg" alt="">
+      <h2>A place for testing, making and figuring things out.</h2>
     </div>
-    <h2>A place for testing, making<br>and figuring things out.</h2>
-    <p style="font-size:0.9rem;color:var(--mid);max-width:540px;margin-top:0.75rem;line-height:1.85;">Workshops for people who want to try things, not just talk about them. Most are free, most are hands-on, and most end with something you&rsquo;ve made.</p>
+    <p style="font-size:0.9rem;color:var(--mid);margin-top:0.5rem;line-height:1.85;max-width:640px;">Workshops for people who want to try things, not just talk about them. Most are free, most are hands-on, and most end with something you&rsquo;ve made &mdash; here&rsquo;s a few, straight from the write-ups.</p>
 
-    <div class="noticeboard" role="list">
-      <div class="poster" role="listitem" tabindex="0" style="--rot:-2deg;">
-        <span class="poster-tag">Workshop</span>
-        <h3>VR<br>Sculpting</h3>
-      </div>
-      <div class="poster" role="listitem" tabindex="0" style="--rot:1.2deg;">
-        <span class="poster-tag">Workshop</span>
-        <h3>Projection<br>Mapping</h3>
-      </div>
-      <div class="poster" role="listitem" tabindex="0" style="--rot:-0.8deg;">
-        <span class="poster-tag">Workshop</span>
-        <h3>Photogrammetry</h3>
-      </div>
-      <div class="poster" role="listitem" tabindex="0" style="--rot:1.8deg;">
-        <span class="poster-tag">Workshop</span>
-        <h3>Animation</h3>
-      </div>
-      <div class="poster" role="listitem" tabindex="0" style="--rot:-1.5deg;">
-        <span class="poster-tag">Workshop</span>
-        <h3>XR<br>Storytelling</h3>
-      </div>
-      <div class="poster" role="listitem" tabindex="0" style="--rot:0.7deg;">
-        <span class="poster-tag">Workshop</span>
-        <h3>Immersive<br>Sound</h3>
-      </div>
-      <div class="poster" role="listitem" tabindex="0" style="--rot:-1.2deg;">
-        <span class="poster-tag">Workshop</span>
-        <h3>TouchDesigner</h3>
-      </div>
-      <div class="poster" role="listitem" tabindex="0" style="--rot:2.2deg;">
-        <span class="poster-tag">Workshop</span>
-        <h3>Creative<br>Coding</h3>
-      </div>
+    <div class="workshop-grid">
+      <a class="card" href="post/touch-designer-projection-mapping.html">
+        <img class="card-img" src="static.wixstatic.com/media/f82aa6_b97cbdf24e8a4a9390ea464da4785337_mv2.jpg/v1/fill/w_324,h_323,fp_0.50_0.50,q_90/f82aa6_b97cbdf24e8a4a9390ea464da4785337_mv2.jpg" alt="Touch Designer Projection Mapping" loading="lazy">
+        <div class="card-body">
+          <p class="card-title">Touch Designer + Projection Mapping</p>
+          <p class="card-desc">A sold-out workshop exploring audio-reactive visuals and projection mapping.</p>
+        </div>
+      </a>
+      <a class="card" href="post/open-brush-modelling-with-tom-ward.html">
+        <img class="card-img" src="static.wixstatic.com/media/f82aa6_57b98c63ec924e9f9af47a5d08fc1384_mv2.jpg/v1/fill/w_323,h_323,fp_0.50_0.50,q_90/f82aa6_57b98c63ec924e9f9af47a5d08fc1384_mv2.jpg" alt="Open Brush Modelling with Tom Ward" loading="lazy">
+        <div class="card-body">
+          <p class="card-title">Open Brush Modelling with Tom Ward</p>
+          <p class="card-desc">VR painting and 3D modelling in an immersive, hands-on session.</p>
+        </div>
+      </a>
+      <a class="card" href="post/clay-photogrammetry-animation.html">
+        <img class="card-img" src="static.wixstatic.com/media/f82aa6_79a43b4cb28643b8bad2ab23209699f7_mv2.jpg/v1/fill/w_323,h_323,fp_0.50_0.50,q_90/f82aa6_79a43b4cb28643b8bad2ab23209699f7_mv2.jpg" alt="Clay Photogrammetry Animation" loading="lazy">
+        <div class="card-body">
+          <p class="card-title">Clay, Photogrammetry &amp; Animation</p>
+          <p class="card-desc">3D-scanning clay sculptures and bringing them to life through animation.</p>
+        </div>
+      </a>
+      <a class="card" href="post/puppetry-xr-theatre-making-with-phoebe-hyder.html">
+        <img class="card-img" src="static.wixstatic.com/media/f82aa6_b1235d56c2fa4e31af5ee0adab47520f_mv2.jpg/v1/fill/w_324,h_323,fp_0.50_0.50,q_90/f82aa6_b1235d56c2fa4e31af5ee0adab47520f_mv2.jpg" alt="Puppetry XR Theatre Making" loading="lazy">
+        <div class="card-body">
+          <p class="card-title">Puppetry &amp; XR Theatre Making with Phoebe Hyder</p>
+          <p class="card-desc">Traditional puppetry craft blended with XR in a collaborative workshop.</p>
+        </div>
+      </a>
     </div>
 
-    <p class="notice-data">356 education attendees across 13 events &mdash; &pound;16,200 equivalent workshop value provided free to the public.</p>
-    <div class="btn-row">
-      <a href="events.html" class="btn btn-filled">See upcoming events</a>
-      <a href="blog.html" class="btn">Read workshop write-ups</a>
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1.25rem;margin-top:0.5rem;">
+      <p style="font-size:0.82rem;color:var(--mid);margin:0;">356 education attendees across 13 events &mdash; &pound;16,200 equivalent workshop value provided free to the public.</p>
+      <div class="btn-row" style="margin:0;">
+        <a href="events.html" class="btn btn-filled">See upcoming events</a>
+        <a href="blog.html" class="btn">Read all write-ups</a>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ─── RESONATE ─── -->
-<section class="section section-dark" id="resonate">
-  <div class="section-inner">
-    <div class="section-label-row">
-      <span class="label">Artist development</span>
-      <span class="year">2023&ndash;2025</span>
+<section class="section section-wide container-wide resonate-section" id="resonate">
+  <div class="resonate-lockup-row">
+    <img class="resonate-wordmark" src="images/resonate-lockup.jpg" alt="Resonate.">
+    <span class="resonate-by">An artist development programme by Play Office</span>
+  </div>
+
+  <div class="resonate-split">
+    <div class="resonate-copy">
+      <blockquote class="resonate-quote">
+        &ldquo;Resonate has given me the opportunity to elevate my practice beyond one medium &mdash; essentially giving me the key to a door I didn&rsquo;t know could open.&rdquo;
+      </blockquote>
+      <p class="resonate-body">Resonate is Play Office&rsquo;s paid artist development programme for people working in immersive media, XR and digital storytelling &mdash; development time, technical support, mentorship and international exhibition opportunities, running cohort after cohort since launch.</p>
+
+      <div class="resonate-stats">
+        <div class="r-stat">
+          <strong>12</strong>
+          <span>artist alumni</span>
+        </div>
+        <div class="r-stat">
+          <strong>&pound;30,000</strong>
+          <span>paid in artist fees</span>
+        </div>
+        <div class="r-stat">
+          <strong>5</strong>
+          <span>countries reached</span>
+        </div>
+      </div>
+      <a href="impact.html" class="btn btn-white" style="margin-top:1.75rem;display:inline-block;">See the full impact &rarr;</a>
     </div>
-    <blockquote class="resonate-quote">
-      &ldquo;Resonate has given me the opportunity to elevate my practice beyond one medium &mdash; essentially giving me the key to a door I didn&rsquo;t know could open.&rdquo;
-    </blockquote>
-    <p class="dark-body" style="max-width:580px;margin-bottom:1.75rem;">Resonate is Play Office&rsquo;s artist development programme for artists experimenting with immersive media, XR, digital storytelling and new forms of public engagement. It provides paid development time, technical support, mentorship and international exhibition opportunities.</p>
-    <div class="resonate-stats">
-      <div class="r-stat">
-        <strong>12</strong>
-        <span>artist alumni</span>
-      </div>
-      <div class="r-stat">
-        <strong>&pound;30,000</strong>
-        <span>paid in artist fees</span>
-      </div>
-      <div class="r-stat">
-        <strong>5</strong>
-        <span>countries reached</span>
-      </div>
+
+    <div class="resonate-video">
+      <iframe src="https://www.youtube-nocookie.com/embed/regaHU0Z7lE" title="Resonate &mdash; the latest cohort" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
-    <a href="impact.html" class="btn btn-white" style="margin-top:2rem;display:inline-block;">See the full impact &rarr;</a>
   </div>
 </section>
 
 <!-- ─── IMPACT NUMBERS ─── -->
 <section class="section impact-poster" id="numbers">
   <div class="section-inner">
-    <div class="section-label-row">
-      <span class="label">By the numbers</span>
-      <span class="year">2023&ndash;2025</span>
-    </div>
     <h2 class="poster-title">Some numbers from the first phase</h2>
     <div class="poster-numbers">
       <div class="poster-num">
@@ -228,10 +240,7 @@
 <!-- ─── RECENT ACTIVITY ─── -->
 <section class="section section-tint" id="activity">
   <div class="section-inner">
-    <div class="section-label-row">
-      <span class="label">Recent activity</span>
-      <span class="year">2025</span>
-    </div>
+    <h2 class="poster-title" style="margin-bottom:2rem;">Recent activity.</h2>
     <div class="archive-grid">
       <a class="archive-main" href="post/in-touch-in-ruin-aspex.html">
         <div class="archive-main-img">
@@ -265,13 +274,13 @@
   </div>
 </section>
 
+<div class="signal-band" aria-hidden="true">
+  <img src="images/photography/texture-signal.jpg" alt="">
+</div>
+
 <!-- ─── VISIT / CONTACT ─── -->
 <section class="section" id="visit">
   <div class="section-inner">
-    <div class="section-label-row">
-      <span class="label">Find us</span>
-      <span class="year">2025</span>
-    </div>
     <div class="visit-grid">
       <div class="visit-left">
         <h2>Come and find us.</h2>
@@ -333,98 +342,6 @@
     <div class="footer-wordmark">P&#x2736;AY OFFICE</div>
   </div>
 </footer>
-
-<script>
-(function () {
-  var canvas = document.getElementById('heroCanvas');
-  // canvas removed — script no-ops
-  if (!canvas) return;
-  if (!canvas) return;
-  var ctx = canvas.getContext('2d');
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var hero = document.querySelector('.hero-new');
-  var W, H, pts = [], t = 0, mx = -9999, my = -9999;
-
-  function setup() {
-    W = canvas.width = hero.offsetWidth;
-    H = canvas.height = hero.offsetHeight;
-    pts = [];
-    var gap = 40;
-    var cols = Math.ceil(W / gap);
-    var rows = Math.ceil(H / gap);
-    for (var i = 0; i <= cols; i++) {
-      for (var j = 0; j <= rows; j++) {
-        if (Math.random() < 0.48) {
-          pts.push({
-            ox: (i + (Math.random() - 0.5) * 0.65) * gap,
-            oy: (j + (Math.random() - 0.5) * 0.65) * gap,
-            r: Math.random() * 1.1 + 0.4,
-            sp: Math.random() * 0.011 + 0.005,
-            ph: Math.random() * 6.28,
-            ln: Math.random() > 0.74
-          });
-        }
-      }
-    }
-  }
-
-  function tick() {
-    ctx.clearRect(0, 0, W, H);
-    if (!reduced) t += 0.32;
-
-    for (var i = 0; i < pts.length; i++) {
-      var p = pts[i];
-      var x = p.ox + (reduced ? 0 : Math.sin(t * p.sp + p.ph) * 8);
-      var y = p.oy + (reduced ? 0 : Math.cos(t * p.sp * 0.72 + p.ph) * 5);
-
-      if (!reduced && mx > -999) {
-        var dx = x - mx, dy = y - my;
-        var d = Math.sqrt(dx * dx + dy * dy);
-        if (d < 85 && d > 0) {
-          var f = (85 - d) / 85;
-          x += (dx / d) * f * 18;
-          y += (dy / d) * f * 18;
-        }
-      }
-
-      if (p.ln) {
-        ctx.strokeStyle = 'rgba(247,247,247,0.09)';
-        ctx.lineWidth = 0.5;
-        ctx.beginPath();
-        ctx.moveTo(x - 14, y);
-        ctx.lineTo(x + 14, y);
-        ctx.stroke();
-      } else {
-        ctx.fillStyle = 'rgba(247,247,247,0.22)';
-        ctx.beginPath();
-        ctx.arc(x, y, p.r, 0, 6.28);
-        ctx.fill();
-      }
-    }
-
-    if (!reduced) requestAnimationFrame(tick);
-  }
-
-  var resizeTimer;
-  window.addEventListener('resize', function () {
-    clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(function () {
-      setup();
-      if (reduced) tick();
-    }, 180);
-  });
-
-  hero.addEventListener('mousemove', function (e) {
-    var r = canvas.getBoundingClientRect();
-    mx = e.clientX - r.left;
-    my = e.clientY - r.top;
-  });
-  hero.addEventListener('mouseleave', function () { mx = my = -9999; });
-
-  setup();
-  requestAnimationFrame(tick);
-})();
-</script>
 
 </body>
 </html>

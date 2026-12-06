@@ -2,10 +2,14 @@
 
 :root {
   --navy: #15073d;
+  --purple-deep: #0a0420;
+  --off-white: #f7f7f7;
+  --paper: #eeece3;
   --dark: #1E1E1E;
   --mid: #555;
   --light: #999;
   --border: #E0E0E0;
+  --line-inv: rgba(247,247,247,0.22);
   --font: 'Helvetica Neue', Helvetica, Arial, sans-serif;
 }
 
@@ -16,7 +20,6 @@ body { font-family: var(--font); color: var(--dark); background: #fff; line-heig
 nav {
   background: #fff;
   border-bottom: 1px solid var(--border);
-  padding: 0 2rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -219,8 +222,9 @@ nav {
 
 /* ─────────────────── SECTIONS ─────────────────── */
 .section { padding: 3.5rem 2rem; }
-.section-inner { max-width: 1100px; margin: 0 auto; }
+.section-inner { }
 .section-dark { background: var(--navy); color: #fff; }
+.section-wide { }
 
 /* ─────────────────── ABOUT GRID ─────────────────── */
 .about-grid {
@@ -413,7 +417,7 @@ nav {
 
 /* ─────────────────── PARTNERS ─────────────────── */
 .partners { background: var(--navy); padding: 3rem 2rem; }
-.partners-inner { max-width: 1100px; margin: 0 auto; }
+.partners-inner { }
 .partners-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -442,8 +446,6 @@ nav {
 /* ─────────────────── FOOTER ─────────────────── */
 footer { background: var(--navy); padding: 2.5rem 2rem; }
 .footer-links-row {
-  max-width: 1100px;
-  margin: 0 auto;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 2rem;
@@ -480,7 +482,7 @@ footer { background: var(--navy); padding: 2.5rem 2rem; }
 
 /* ─────────────────── PAGE HEADER (blog/gallery) ─────────────────── */
 .page-header { background: var(--navy); padding: 4rem 2rem 3rem; }
-.page-header-inner { max-width: 1100px; margin: 0 auto; }
+.page-header-inner { }
 .page-header .section-label-row { border-top-color: rgba(255,255,255,0.15); margin-bottom: 1rem; }
 .page-header .section-label-row .label { color: rgba(255,255,255,0.65); }
 .page-header .section-label-row .year { color: rgba(255,255,255,0.25); }
@@ -734,57 +736,6 @@ footer { background: var(--navy); padding: 2.5rem 2rem; }
 
 /* ─────────────────── HOMEPAGE REDESIGN ─────────────────── */
 
-/* Hero full-width video */
-.hero-new {
-  position: relative;
-  height: 100svh;
-  height: 100vh;
-  overflow: hidden;
-  background: #000;
-}
-.hero-video-bg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  z-index: 0;
-}
-.hero-glyphs {
-  position: absolute;
-  top: 2rem;
-  left: 2.5rem;
-  display: flex;
-  gap: 1.25rem;
-  align-items: center;
-  z-index: 2;
-}
-.hero-glyph {
-  width: 44px;
-  height: 44px;
-  object-fit: contain;
-  mix-blend-mode: multiply;
-}
-.hero-text {
-  position: absolute;
-  bottom: 3.5rem;
-  left: 2.5rem;
-  z-index: 2;
-  max-width: 80vw;
-}
-.hero-text h1 {
-  font-size: clamp(3rem, 9vw, 7.5rem);
-  font-weight: 800;
-  color: #fff;
-  letter-spacing: -0.04em;
-  line-height: 1.05;
-  display: inline;
-  background-color: var(--navy);
-  padding: 0.06em 0.18em;
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
-}
-
 /* BORROW / LEARN / MAKE / MEET */
 .blmm { border-top: 1px solid var(--border); }
 .blmm-item {
@@ -941,20 +892,41 @@ footer { background: var(--navy); padding: 2.5rem 2rem; }
   margin: 1rem 0 1.5rem;
 }
 
-/* Resonate section */
+/* Resonate: its own sub-brand identity (teal/mauve ripple texture, the
+   lowercase "resonate." wordmark) nested inside the Play Office system
+   rather than painted over with it — real assets from the studio's own
+   Resonate brand kit, not the site's navy/glyph language. */
+.resonate-section {
+  padding-block: clamp(32px,4.5vw,52px);
+  background: #2e5457;
+  background-image: linear-gradient(rgba(18,36,38,0.62), rgba(18,36,38,0.74)), url('images/photography/resonate-ripple-texture.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+.resonate-lockup-row { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.75rem; flex-wrap: wrap; }
+.resonate-wordmark { height: clamp(38px,4.6vw,56px); width: auto; display: block; }
+.resonate-by { font-size: 0.72rem; letter-spacing: 0.05em; color: rgba(247,247,247,0.6); }
+
+.resonate-split { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(28px,4vw,56px); align-items: center; }
+.resonate-video { position: relative; aspect-ratio: 16/9; overflow: hidden; background: rgba(0,0,0,0.3); box-shadow: 0 20px 60px rgba(8,18,19,0.45); }
+.resonate-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+@media (max-width: 860px) { .resonate-split { grid-template-columns: 1fr; } .resonate-video { order: -1; } }
+
 .resonate-quote {
-  font-size: clamp(1.25rem, 2.8vw, 1.9rem);
+  font-size: clamp(1.2rem, 2.2vw, 1.55rem);
   font-weight: 700;
   font-style: italic;
-  color: #f7f7f7;
+  color: #fff;
   line-height: 1.42;
   letter-spacing: -0.02em;
-  max-width: 820px;
-  margin: 0 0 2rem;
+  max-width: 480px;
+  margin: 0 0 1.1rem;
   padding: 0;
   border: none;
 }
-.resonate-stats { display: flex; gap: 3rem; flex-wrap: wrap; margin-top: 1rem; }
+.resonate-body { font-size: 0.88rem; line-height: 1.8; color: rgba(247,247,247,0.72); max-width: 460px; }
+.resonate-stats { display: flex; gap: 3rem; flex-wrap: wrap; margin-top: 1.25rem; }
 .r-stat { display: flex; flex-direction: column; }
 .r-stat strong { font-size: 1.75rem; font-weight: 800; color: #f7f7f7; letter-spacing: -0.04em; line-height: 1; margin-bottom: 0.3rem; }
 .r-stat span { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.09em; color: rgba(247,247,247,0.4); }
@@ -1130,9 +1102,6 @@ footer { background: var(--navy); padding: 2.5rem 2rem; }
 
 /* ─────────────────── RESPONSIVE ─────────────────── */
 @media (max-width: 960px) {
-  .hero-glyphs { top: 1.5rem; left: 1.5rem; gap: 1rem; }
-  .hero-glyph { width: 36px; height: 36px; }
-  .hero-text { bottom: 2.5rem; left: 1.5rem; }
   .blmm-item { padding: 1.25rem 2rem; flex-direction: column; gap: 0.35rem; }
   .blmm-word { min-width: auto; font-size: clamp(1.8rem, 5vw, 3.5rem); }
   .blmm-desc { font-size: 0.9rem; }
@@ -1169,9 +1138,6 @@ footer { background: var(--navy); padding: 2.5rem 2rem; }
   .tech-img-pair { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 600px) {
-  .hero-glyph { width: 30px; height: 30px; }
-  .hero-text { bottom: 2rem; left: 1.25rem; }
-  .hero-text h1 { font-size: 2.4rem; }
   .blmm-item { padding: 1rem 1.25rem; }
   .blmm-word { font-size: 2rem; }
   .noticeboard { flex-direction: column; }
@@ -1202,3 +1168,220 @@ footer { background: var(--navy); padding: 2.5rem 2rem; }
   .involve-card { border-right: none; }
   .mini-stats { gap: 1.25rem; }
 }
+
+/* ═══════════════════════════════════════════════════════════════
+   REDESIGN v2 — "Studio Floor" foundation, Interference restraint.
+   ═══════════════════════════════════════════════════════════════ */
+
+/* (.container-wide / .section-inner / .section-wide no longer carry any width
+   of their own — see "ONE PAGE EDGE" at the end of this file.) */
+.container-wide { }
+
+/* ---- hero: two columns. Navy is a fixed sidebar; the video fills
+   whatever's left, and its aspect-ratio governs the row's height, so
+   the box is always the video's true 16:9 shape, never a guessed size. ---- */
+.hero-grid { display: flex; overflow: hidden; }
+.hero-navy { flex: 0 0 calc(392px + var(--edge)); overflow: hidden; background: var(--navy); color: #fff; padding: 28px 28px 28px var(--edge); display: flex; flex-direction: column; justify-content: flex-end; }
+.hero-navy:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
+.hero-navy h1 { font-size: clamp(1.7rem,2.6vw,2.5rem); font-weight: 400; line-height: 1.14; letter-spacing: -0.01em; }
+
+.hero-photo { flex: 1 1 0%; min-width: 0; margin: 0; position: relative; overflow: hidden; background: #1a1030; aspect-ratio: 16/9; }
+.hero-photo video { width: 100%; height: 100%; object-fit: cover; display: block; }
+@media (max-width: 860px) {
+  .hero-grid { flex-direction: column; }
+  .hero-navy { flex-basis: auto; min-height: 200px; }
+  .hero-photo { aspect-ratio: 16/9; }
+}
+
+/* ---- what we do: four expanding panels in the site's own navy. At rest they
+   share the row equally; hover/focus one and it widens, the others squeeze
+   to a title, the photographed signal texture fades in behind (still, not
+   animated), the white glyph stays put and blends against it, and the
+   fuller copy replaces the one-liner. ---- */
+.offer { background: var(--off-white); padding-block: clamp(40px,6vw,64px); }
+.offer-grid { display: flex; gap: clamp(8px,1vw,14px); height: clamp(400px,34vw,520px); }
+.offer-item {
+  --glyph: url('glyph-star.png');
+  position: relative; flex: 1 1 0; min-width: 0; overflow: hidden;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: clamp(18px,2vw,28px);
+  background: var(--navy); color: #fff; text-decoration: none;
+  transition: flex-grow 0.55s cubic-bezier(0.22,1,0.36,1);
+}
+.offer-item:nth-child(2) { --glyph: url('glyph-clover.png'); }
+.offer-item:nth-child(3) { --glyph: url('glyph-blob.png'); }
+.offer-item:nth-child(4) { --glyph: url('glyph-play.svg'); }
+.offer-item:hover, .offer-item:focus-visible { flex-grow: 2.6; }
+.offer-item:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+
+/* real photographed screen interference, not a gradient. A different crop
+   per panel (via background-position) so four panels showing the same
+   source image don't read as one stamp repeated. */
+.offer-item::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background-image: url('images/photography/texture-signal.jpg');
+  background-size: 220% auto;
+  opacity: 0; transition: opacity 0.4s ease;
+}
+.offer-item:nth-child(1)::before { background-position: 0% 0%; }
+.offer-item:nth-child(2)::before { background-position: 100% 20%; }
+.offer-item:nth-child(3)::before { background-position: 20% 100%; }
+.offer-item:nth-child(4)::before { background-position: 100% 100%; }
+.offer-item:hover::before, .offer-item:focus-visible::before { opacity: 1; }
+
+/* glyph: white, top-right, and it never moves. On hover it switches to an
+   exclusion blend so it reacts to the texture under it instead of sitting
+   on top as a flat icon. (White, because exclusion with black is a no-op:
+   a+b-2ab at a=0.) */
+.offer-glyph {
+  position: absolute; top: clamp(14px,1.6vw,24px); left: clamp(18px,2vw,28px);
+  width: clamp(110px,12vw,170px); aspect-ratio: 1;
+  background-color: #fff;
+  -webkit-mask: var(--glyph) center / contain no-repeat; mask: var(--glyph) center / contain no-repeat;
+}
+.offer-item:hover .offer-glyph, .offer-item:focus-visible .offer-glyph { mix-blend-mode: exclusion; }
+
+.offer-text { position: relative; z-index: 1; max-width: 30rem; }
+.offer-word { font-size: clamp(1.15rem,1.9vw,1.75rem); font-weight: 700; letter-spacing: -0.01em; line-height: 1.1; color: #fff; }
+.offer-desc { font-size: 0.9rem; line-height: 1.5; margin-top: 8px; color: #f2effa; }
+.offer-stat { font-weight: 700; color: #fff; }
+
+/* one-liner <-> fuller copy: grid-rows collapse so the block grows from the
+   bottom edge without the panel's height changing */
+.offer-swap { display: grid; transition: grid-template-rows 0.4s ease, opacity 0.4s ease; }
+.offer-swap > div { min-height: 0; overflow: hidden; }
+.offer-short { grid-template-rows: 1fr; }
+.offer-full { grid-template-rows: 0fr; opacity: 0; }
+.offer-item:hover .offer-short, .offer-item:focus-visible .offer-short { grid-template-rows: 0fr; opacity: 0; }
+.offer-item:hover .offer-full, .offer-item:focus-visible .offer-full { grid-template-rows: 1fr; opacity: 1; }
+/* while one panel is open, the squeezed ones show only their title */
+.offer-grid:has(.offer-item:is(:hover,:focus-visible)) .offer-item:not(:hover):not(:focus-visible) .offer-short { grid-template-rows: 0fr; opacity: 0; }
+
+/* no hover (touch) or not enough width for a four-up row: nothing expands —
+   every panel shows its full copy and a still glyph */
+@media (hover: none), (max-width: 1100px) {
+  .offer-item, .offer-item:hover, .offer-item:focus-visible { flex-grow: 1; }
+  .offer-short, .offer-item:hover .offer-short, .offer-item:focus-visible .offer-short,
+  .offer-grid:has(.offer-item:is(:hover,:focus-visible)) .offer-item:not(:hover):not(:focus-visible) .offer-short { grid-template-rows: 0fr; opacity: 0; }
+  .offer-full, .offer-item:hover .offer-full, .offer-item:focus-visible .offer-full { grid-template-rows: 1fr; opacity: 1; }
+  .offer-item:hover .offer-glyph, .offer-item:focus-visible .offer-glyph { mix-blend-mode: normal; }
+}
+@media (max-width: 1100px) {
+  .offer-grid { display: grid; grid-template-columns: repeat(2,1fr); height: auto; }
+  .offer-item { min-height: 300px; }
+  .offer-glyph { width: clamp(96px,16vw,140px); }
+}
+@media (max-width: 600px) { .offer-grid { grid-template-columns: 1fr; } .offer-item { min-height: 280px; } }
+@media (prefers-reduced-motion: reduce) {
+  .offer-item, .offer-item::before, .offer-swap { transition: none; }
+}
+
+/* ---- event strip: full width, its own quiet row, inset to the same
+   gutter as everything else ---- */
+.event-strip { background: var(--paper); display: flex; align-items: center; gap: clamp(24px,4vw,48px); padding-block: clamp(24px,3.5vw,36px); flex-wrap: wrap; }
+.event-strip .es-meta { display: flex; flex-direction: column; gap: 3px; flex: none; }
+.event-strip .es-meta .es-date { font-size: 1rem; font-weight: 700; color: var(--dark); white-space: nowrap; }
+.event-strip .es-meta .es-tag { font-size: 0.8rem; color: var(--mid); white-space: nowrap; }
+.event-strip .es-card { display: flex; align-items: center; gap: 20px; }
+.event-strip .es-card .es-ph { width: 74px; height: 92px; flex: none; overflow: hidden; background: var(--navy); }
+.event-strip .es-card .es-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.event-strip .es-title { font-size: 1.02rem; font-weight: 700; color: var(--dark); }
+.event-strip .es-desc { font-size: 0.88rem; color: var(--mid); margin-top: 2px; }
+@media (max-width: 860px) { .event-strip .es-desc { display: none; } }
+
+/* ---- equip split: precise text | photo pairing ---- */
+/* ---- section glyph mark: ties equipment/workshops/resonate back to
+   their matching offer-box glyph (star/play/clover) on the homepage ---- */
+.section-glyph-head { display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1rem; }
+.section-glyph-head h2 { margin-bottom: 0; }
+.section-glyph { width: clamp(32px,3.6vw,46px); height: clamp(32px,3.6vw,46px); object-fit: contain; flex: none; margin-top: 0.3em; opacity: 0.92; }
+.section-dark .section-glyph { filter: brightness(0) invert(1); }
+
+/* ---- equipment section: poster spread (two photo panels + navy copy
+   panel), closer to the studio's own original equipment-library page ---- */
+.equip-poster-section { padding-block: clamp(22px,3vw,32px); }
+.equip-eyebrow { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; flex-wrap: wrap; }
+.equip-eyebrow-glyph { width: 24px; height: 24px; margin-top: 0; }
+.equip-eyebrow-label { font-size: 0.82rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #fff; }
+.equip-eyebrow-meta { font-size: 0.78rem; color: rgba(247,247,247,0.45); }
+
+.equip-poster-row { display: flex; height: clamp(280px,28vw,420px); }
+.equip-panel { position: relative; overflow: hidden; flex: 1 1 0%; min-width: 0; background: var(--navy); }
+.equip-panel img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.equip-panel figcaption {
+  position: absolute; top: 0; right: 0; bottom: 0; width: 2.6em;
+  display: flex; align-items: center; justify-content: center;
+  writing-mode: vertical-rl; transform: rotate(180deg);
+  padding: 1.25rem 0;
+  font-size: clamp(1.15rem,1.9vw,1.55rem);
+  line-height: 1.3;
+  color: #fff;
+}
+.equip-panel figcaption strong { font-weight: 800; }
+.equip-panel-copy {
+  flex: 1.5 1 0%;
+  display: flex; flex-direction: column; justify-content: center;
+  padding: clamp(26px,3vw,48px);
+}
+.equip-panel-copy h3 { font-size: clamp(1.4rem,2.4vw,1.9rem); font-weight: 800; line-height: 1.2; letter-spacing: -0.02em; color: #fff; margin-bottom: 1rem; }
+.equip-panel-copy p { font-size: 0.88rem; line-height: 1.75; color: rgba(247,247,247,0.68); margin-bottom: 1.5rem; }
+@media (max-width: 820px) {
+  .equip-poster-row { flex-direction: column; height: auto; }
+  .equip-panel { aspect-ratio: 16/9; flex: none; }
+  .equip-panel-copy { aspect-ratio: auto; }
+  .equip-panel figcaption { display: none; }
+}
+
+/* ---- workshops: real write-up cards instead of an abstract category list ---- */
+.workshop-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: clamp(18px,2.2vw,28px); margin: 1.5rem 0 1.75rem; }
+@media (max-width: 900px) { .workshop-grid { grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 480px) { .workshop-grid { grid-template-columns: 1fr; } }
+
+/* ---- signal band: texture used sparingly, as a real photographed asset ---- */
+.signal-band { position: relative; height: clamp(64px,10vw,120px); overflow: hidden; background: var(--purple-deep); }
+.signal-band img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.55; mix-blend-mode: screen; }
+
+/* ═══════════════════════════════════════════════════════════════
+   ONE PAGE EDGE
+   Every full-width band (nav, sections, page header, partners, footer)
+   gets its side padding from the single --edge token below, so its
+   content starts and ends on the same two lines as every other band.
+   Wrappers inside a band carry no width, max-width or margin of their
+   own — so there is nothing to stack up or cancel out.
+
+   --edge is a % padding: it resolves against the band's containing
+   block, i.e. the width *excluding* the scrollbar, so it stays exact
+   where 100vw would drift by ~15px on Windows.
+     narrow screens: the gutter
+     wide screens:   half of whatever is left once the content column
+                     (--page-max minus both gutters) is centred
+   ═══════════════════════════════════════════════════════════════ */
+:root {
+  --page-max: 1800px;
+  --gutter: 2rem;
+  --edge: max(var(--gutter), calc((100% - (var(--page-max) - 2 * var(--gutter))) / 2));
+}
+@media (max-width: 600px) { :root { --gutter: 1.25rem; } }
+
+:is(nav, main > section, footer, .page-header, .partners, .section) {
+  padding-inline: var(--edge);
+}
+
+/* The hero is the one band whose *boxes* are the background (navy block +
+   video), so it runs to both screen edges like every other band's colour;
+   the headline's own left padding (see .hero-navy) puts the text back on
+   the shared content edge. */
+.hero-grid { padding-inline: 0; }
+
+/* ═══════════════════════════════════════════════════════════════
+   SIDE FRAME
+   A solid border down both sides of the whole page. It lives on <body>,
+   so every band's width — and therefore --edge above, which is a %
+   of the containing block — already excludes it. Nothing else needs to
+   know it exists. Change the two tokens to restyle it.
+   ═══════════════════════════════════════════════════════════════ */
+:root {
+  --frame-width: clamp(12px, 4vw, 64px);
+  --frame-color: #fff;
+}
+body { border-inline: var(--frame-width) solid var(--frame-color); }
