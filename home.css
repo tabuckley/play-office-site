@@ -257,6 +257,15 @@ html:has(body.home) { --nav-h: 0px; }
   text-transform: uppercase; color: var(--navy);
 }
 .home main .way h3 em { font-weight: inherit; background: none; }
+/* hover: the title underlines itself, like the hero menu, so the row reads as clickable */
+.home main .way h3 {
+  justify-self: start; width: fit-content; padding-bottom: 6px;
+  background: linear-gradient(var(--navy), var(--navy)) 0 100% / 0 3px no-repeat;
+  transition: background-size 0.3s cubic-bezier(0.22,1,0.36,1);
+}
+.way summary:hover h3, .way summary:focus-visible h3 { background-size: 100% 3px; }
+.way[open] summary h3 { background-size: 100% 3px; }
+@media (prefers-reduced-motion: reduce) { .home main .way h3 { transition: none; } }
 .way-sum { font-size: 1rem; font-weight: 700; line-height: 1.4; color: var(--navy); }
 .way-toggle { width: 40px; height: 40px; transition: transform 0.56s cubic-bezier(.22,1,.36,1); }
 .way summary:hover .way-toggle { transform: rotate(45deg); }
