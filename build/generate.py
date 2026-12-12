@@ -41,6 +41,9 @@ MARKER_BLOG_NEWS_START = "<!-- GENERATED:BLOG-GRID-NEWS:START -->"
 MARKER_BLOG_NEWS_END = "<!-- GENERATED:BLOG-GRID-NEWS:END -->"
 MARKER_JOURNAL_START = "<!-- GENERATED:JOURNAL-GRID:START -->"
 MARKER_JOURNAL_END = "<!-- GENERATED:JOURNAL-GRID:END -->"
+MARKER_HOME_JOURNAL_START = "<!-- GENERATED:HOME-JOURNAL:START -->"
+MARKER_HOME_JOURNAL_END = "<!-- GENERATED:HOME-JOURNAL:END -->"
+HOME_JOURNAL_COUNT = 8
 MARKER_EVENTS_UPCOMING_START = "<!-- GENERATED:EVENTS-UPCOMING:START -->"
 MARKER_EVENTS_UPCOMING_END = "<!-- GENERATED:EVENTS-UPCOMING:END -->"
 MARKER_NEXT_EVENT_START = "<!-- GENERATED:NEXT-EVENT:START -->"
@@ -597,6 +600,28 @@ def update_blog_html(env: Environment, posts: list[BlogPost], dry_run: bool, cha
     write_if_changed(path, text, dry_run, changed)
 
 
+def update_home_journal(posts: list[BlogPost], dry_run: bool, changed: list[Path]) -> None:
+    """The homepage 'From the journal' carousel: the newest posts, so new ones appear on their own."""
+    path = REPO_ROOT / "index.html"
+    text = path.read_text(encoding="utf-8")
+    if MARKER_HOME_JOURNAL_START not in text:
+        return
+    cards = []
+    for p in sorted(posts, key=lambda p: (p.date, p.title), reverse=True)[:HOME_JOURNAL_COUNT]:
+        img = p.image or (p.gallery[0] if p.gallery else "")
+        pic = (f'      <img src="{img}" alt="" loading="lazy" decoding="async" sizes="(max-width: 760px) 100vw, 50vw">\n'
+               if img else "")
+        label = "Workshop" if p.category == "workshop" else "News"
+        cards.append(
+            f'    <li><a class="jc-card" href="post/{p.slug}.html">\n{pic}'
+            f'      <span class="jc-meta"><span>{label}</span><span>{p.date.strftime("%b %Y")}</span></span>\n'
+            f'      <span class="jc-title">{p.title}</span>\n'
+            f'      <span class="jc-desc">{p.summary}</span>\n'
+            f'    </a></li>')
+    text = splice_markers(text, MARKER_HOME_JOURNAL_START, MARKER_HOME_JOURNAL_END, "\n".join(cards))
+    write_if_changed(path, text, dry_run, changed)
+
+
 def update_events_html(env: Environment, past_events: list[Event], upcoming_events: list[Event],
                         today: date, dry_run: bool, changed: list[Path]) -> None:
     path = REPO_ROOT / "programme.html"
@@ -701,6 +726,7 @@ def main() -> int:
     if "blog" in only:
         render_posts(env, posts, args.dry_run, changed)
         update_blog_html(env, posts, args.dry_run, changed)
+        update_home_journal(posts, args.dry_run, changed)
         write_sitemap_and_feed(posts, args.dry_run, changed)
         # titles, descriptions, share cards and structured data on every non-post page
         seo.apply_static_pages(REPO_ROOT, posts,

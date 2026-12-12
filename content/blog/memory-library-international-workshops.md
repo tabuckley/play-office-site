@@ -29,7 +29,7 @@ Bangladeshi artist Zihan Karim led a mobile filmmaking workshop using handmade p
 
 ## Film Archiving and Negative Scanning with Yasmina Hilal
 
-On 17 November Lebanese artist Yasmina Hilal took a group into the Portsmouth Historic Dockyard archives. We worked with negatives from Tripoli alongside negatives from the Dockyard: two port cities, side by side on the lightbox. Participants learnt how to handle, scan and care for film, and talked about what gets kept and who gets to look at it.
+On 17 November Yasmina Hilal, who came to us through our partners at Marsah in Tripoli, took a group into the Portsmouth Historic Dockyard archives. We worked with negatives from Tripoli alongside negatives from the Dockyard: two port cities, side by side on the lightbox. Participants learnt how to handle, scan and care for film, and talked about what gets kept and who gets to look at it.
 
 ## Eponymous Forms: Digital Avatar Creation
 
