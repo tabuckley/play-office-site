@@ -1,4 +1,22 @@
 <footer class="h-footer">
+  <div class="hf-news">
+    <div class="hf-news-text">
+      <h2 id="hf-news-h">Newsletter</h2>
+      <p>Workshops, open calls and news from the studio. Unsubscribe any time.</p>
+    </div>
+    <div class="hf-news-box">
+      <form class="hf-news-form" action="https://assets.mailerlite.com/jsonp/2864005/forms/206647006336124122/subscribe" method="post" aria-labelledby="hf-news-h">
+        <label class="hf-news-label" for="hf-news-email">Email address</label>
+        <input id="hf-news-email" type="email" name="fields[email]" required autocomplete="email" placeholder="Your email address">
+        <input type="hidden" name="ml-submit" value="1">
+        <input type="hidden" name="anticsrf" value="true">
+        <button type="submit">Sign up</button>
+      </form>
+      <p class="hf-news-msg" role="status" aria-live="polite"></p>
+      <p class="hf-news-small">We use MailerLite to send it. See our <a href="{{ prefix }}privacy-policy.html">privacy policy</a>.</p>
+    </div>
+  </div>
+  <script src="{{ prefix }}newsletter.js" defer></script>
   <div class="hf-cols">
     <div>
       <h2>Explore</h2>
