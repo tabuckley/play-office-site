@@ -58,7 +58,7 @@ def organization() -> dict:
         "url": f"{SITE_URL}/",
         "logo": {"@type": "ImageObject", "url": f"{SITE_URL}/icon-512.png", "width": 512, "height": 512},
         "image": f"{SITE_URL}/{DEFAULT_CARD}",
-        "email": "Thomas@thomas-buckley.com",
+        "email": "hello@play-office.com",
         "telephone": "+44 7530 456839",
         "address": ADDRESS,
         "geo": GEO,
