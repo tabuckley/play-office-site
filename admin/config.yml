@@ -8,7 +8,7 @@ backend:
   branch: main
   # The small Cloudflare Worker that handles "Sign in with GitHub".
   # Replace with your worker's address once it's deployed (see admin/README.md).
-  base_url: https://REPLACE-WITH-YOUR-WORKER.workers.dev
+  base_url: https://play-office-admin-auth.thomas-da1.workers.dev
   # the repo is public, so ask GitHub only for the access needed to save posts
   auth_scope: public_repo
 
