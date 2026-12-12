@@ -613,6 +613,40 @@ def update_events_html(env: Environment, past_events: list[Event], upcoming_even
     write_if_changed(path, text, dry_run, changed)
 
 
+def _clock(iso: str | None) -> str:
+    """'2027-01-17T14:30:00+00:00' -> '2.30pm'; '' if there is no time."""
+    if not iso or len(iso) < 16:
+        return ""
+    h, m = int(iso[11:13]), int(iso[14:16])
+    suffix = "am" if h < 12 else "pm"
+    h12 = h % 12 or 12
+    return f"{h12}{suffix}" if m == 0 else f"{h12}.{m:02d}{suffix}"
+
+
+def render_hero_next(coming: list[Event]) -> str:
+    """The homepage hero's 'Next workshop' panel: the soonest Eventbrite event,
+    with a booking button. Empty when nothing is booked."""
+    if not coming:
+        return ""
+    nxt = coming[0]
+    link = esc(nxt.external_url or "programme.html")
+    when = nxt.date_display
+    start, end = _clock(nxt.start), _clock(nxt.end)
+    if start:
+        when += f", {start}" + (f" to {end}" if end and nxt.end and nxt.end[:10] == (nxt.start or "")[:10] else "")
+    place = f'<span class="h-next-where">{nxt.location}</span>' if nxt.location else ""
+    more = ""
+    if len(coming) > 1:
+        n = len(coming) - 1
+        more = f'\n        <a class="h-next-more" href="programme.html">+ {n} more coming up</a>'
+    return (f'      <div class="h-next">\n'
+            f'        <p class="h-next-kicker">Next workshop</p>\n'
+            f'        <p class="h-next-title"><a href="{link}" target="_blank" rel="noopener">{nxt.title}</a></p>\n'
+            f'        <p class="h-next-when">{when}{place}</p>\n'
+            f'        <a class="h-next-btn" href="{link}" target="_blank" rel="noopener">Book a free place</a>{more}\n'
+            f'      </div>')
+
+
 def update_upcoming_only(env: Environment, upcoming_events: list[Event], today: date,
                          dry_run: bool, changed: list[Path]) -> None:
     """Eventbrite only: refresh the upcoming list on programme.html and the hero's
@@ -622,12 +656,8 @@ def update_upcoming_only(env: Environment, upcoming_events: list[Event], today: 
                           MARKER_EVENTS_UPCOMING_END, render_events_upcoming_fragment(env, upcoming_events, today))
     write_if_changed(path, text, dry_run, changed)
 
-    nxt = next((e for e in sorted(upcoming_events, key=lambda e: e.date) if datelib.is_upcoming(e.date, today)), None)
-    hero = ""
-    if nxt:
-        link = esc(nxt.external_url or "")
-        hero = (f'      <p class="h-next"><span>Next event</span><a href="{link}" target="_blank" rel="noopener">'
-                f'{nxt.title}<br>{nxt.date_display}</a></p>')
+    coming = [e for e in sorted(upcoming_events, key=lambda e: e.date) if datelib.is_upcoming(e.date, today)]
+    hero = render_hero_next(coming)
     path = REPO_ROOT / "index.html"
     text = splice_markers(path.read_text(encoding="utf-8"), MARKER_NEXT_EVENT_START, MARKER_NEXT_EVENT_END, hero)
     write_if_changed(path, text, dry_run, changed)
