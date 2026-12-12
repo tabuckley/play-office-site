@@ -421,6 +421,14 @@ html:has(body.home) { --nav-h: 0px; }
 .h-team-links li { display: block; border: 0; padding: 0; margin: 0 0 4px; }
 .h-team-links a { color: var(--navy); font-weight: 800; font-size: 0.9rem; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 2px; }
 .h-team-links a[target="_blank"]::after { content: " \2197\FE0E"; }
+/* who's who: big portrait on top, details underneath */
+.h-team-grid li { flex-direction: column; align-items: stretch; gap: 0; padding-top: 0; border-top: 0; }
+.h-team-photo { flex: none; width: 100%; aspect-ratio: 4 / 5; margin-bottom: 18px; }
+.h-team-photo img { object-position: 50% 20%; }
+.h-team-grid li > div { border-top: 2px solid var(--navy); padding-top: 14px; }
+.h-team-name { font-size: clamp(1.4rem, 2.2vw, 2rem); margin-bottom: 8px; }
+.h-team-bio { max-width: 44ch; }
+.home .h-team { align-items: start; }
 @media (max-width: 900px) { .home .h-team { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .h-team-grid { grid-template-columns: 1fr; } }
 
