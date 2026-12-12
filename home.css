@@ -318,13 +318,13 @@ html:has(body.home) { --nav-h: 0px; }
 .h-res-sname { font-weight: 800; font-size: clamp(1rem, 1.5vw, 1.35rem); line-height: 1.1; letter-spacing: -0.02em; text-transform: uppercase; margin: 0 0 6px; }
 .h-res-links { display: flex; flex-wrap: wrap; gap: 4px 14px; }
 .h-res-big .h-res-links { margin-top: 8px; }
-.h-res-links a::after { content: " \2197"; }
+.h-res-links a::after { content: " \2197\FE0E"; }
 .h-res-link { color: #fff; font-weight: 700; font-size: 0.9rem; text-decoration: underline; text-underline-offset: 3px; }
 .h-res-lower > .h-res-cohort:last-child { display: flex; flex-direction: column; }
 .h-res-list { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
 .h-res-list li { border-bottom: 1px solid rgba(255,255,255,0.25); }
 .h-res-list a, .h-res-list span { display: block; padding: 10px 0; font-size: clamp(1.15rem, 2.1vw, 2rem); line-height: 1.15; letter-spacing: -0.02em; color: #fff; font-weight: 700; text-decoration: none; }
-.h-res-list a::after { content: ' \2197'; opacity: 0.6; }
+.h-res-list a::after { content: ' \2197\FE0E'; opacity: 0.6; }
 .h-res-list a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 @media (max-width: 860px) {
@@ -398,7 +398,7 @@ html:has(body.home) { --nav-h: 0px; }
 .h-team-links { list-style: none; margin: 10px 0 0; padding: 0; }
 .h-team-links li { display: block; border: 0; padding: 0; margin: 0 0 4px; }
 .h-team-links a { color: var(--navy); font-weight: 800; font-size: 0.9rem; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 2px; }
-.h-team-links a[target="_blank"]::after { content: " \2197"; }
+.h-team-links a[target="_blank"]::after { content: " \2197\FE0E"; }
 @media (max-width: 900px) { .home .h-team { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .h-team-grid { grid-template-columns: 1fr; } }
 
@@ -468,7 +468,7 @@ html:has(body.home) { --nav-h: 0px; }
 .h-visit-grid p, .h-visit-grid address { font-style: normal; font-size: 1rem; line-height: 1.5; margin: 0 0 12px; }
 .h-visit-grid a { color: var(--navy); font-weight: 800; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 2px; }
 .h-visit-grid div > a { display: table; margin-top: 6px; }
-.h-visit-grid a[target="_blank"]::after { content: " \2197"; }
+.h-visit-grid a[target="_blank"]::after { content: " \2197\FE0E"; }
 .h-visit-game { position: relative; margin: 0; min-height: 560px; background: var(--navy); display: flex; flex-direction: column; }
 .mg-stage { position: relative; flex: 1 1 0; min-height: 0; }
 .h-visit-game canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; cursor: pointer; touch-action: pan-y; }
@@ -501,3 +501,32 @@ html:has(body.home) { --nav-h: 0px; }
   .h-visit-game { min-height: 0; aspect-ratio: 4 / 5; }
 }
 @media (max-width: 520px) { .h-visit-grid { grid-template-columns: 1fr; } }
+
+/* ═══ PHONE FIXES ═══ */
+@media (max-width: 760px) {
+  /* hero: start the logo below the Menu button */
+  .h-hero-inner { padding-top: 84px; }
+}
+@media (max-width: 900px) {
+  /* framed photos (section 2, Since 2023): the frame keeps its full border */
+  .h-split-photo.h-split-photo-framed { aspect-ratio: auto; }
+  .h-split-photo-framed img { height: auto; aspect-ratio: 4 / 3; }
+}
+/* opened routes: Safari can collapse percentage heights here */
+.way-text img { min-height: 0; }
+@media (max-width: 600px) { .way-text img { height: auto; } }
+.way-tile a { color: #fff; }
+@media (max-width: 860px) {
+  /* Resonate III: all three artists on one row */
+  .h-res-big { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .h-res-big figcaption.h-res-name { font-size: 0.82rem; letter-spacing: -0.01em; padding: 32px 8px 8px; }
+  .h-res-sfig figcaption.h-res-sname { font-size: 0.7rem; letter-spacing: 0; padding: 28px 6px 8px; }
+  .h-res-big .h-res-links, .h-res-small .h-res-links { flex-direction: column; gap: 6px; font-size: 0.82rem; }
+}
+@media (max-width: 600px) {
+  /* footer: address and contact full width, then Explore and Legal side by side */
+  .hf-cols > div:nth-child(2) { grid-column: 1 / -1; order: -2; }
+  .hf-cols > div:nth-child(3) { grid-column: 1 / -1; order: -1; }
+  .h-footer .partner-logos { zoom: 0.7; gap: 24px 40px; }
+  .hf-news-form button { padding: 0 18px; }
+}
