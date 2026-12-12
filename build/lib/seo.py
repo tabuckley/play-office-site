@@ -126,6 +126,12 @@ def _attr(text: str) -> str:
     return html.escape(html.unescape(text), quote=True)
 
 
+# Cloudflare Web Analytics for www.play-office.com: counts visits without cookies
+# or personal data (see privacy-policy.html). The token is public by design.
+ANALYTICS = ("<script defer src='https://static.cloudflareinsights.com/beacon.min.js' "
+             "data-cf-beacon='{\"token\": \"42303f2fc6154f028a8432cba76a6954\"}'></script>")
+
+
 def head_block(*, rel: str, prefix: str, title: str, description: str, card: str, card_alt: str,
                og_type: str = "website", graph: list[dict] | None = None,
                published: str | None = None, section: str | None = None,
@@ -173,6 +179,7 @@ def head_block(*, rel: str, prefix: str, title: str, description: str, card: str
         data = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False,
                           separators=(",", ":")).replace("</", "<\\/")
         lines.append(f'<script type="application/ld+json">{data}</script>')
+    lines.append(ANALYTICS)
     lines.append("<!-- SEO:END -->")
     return "\n  ".join(lines)
 
