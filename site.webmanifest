@@ -1,0 +1,15 @@
+{
+  "name": "Play Office",
+  "short_name": "Play Office",
+  "description": "Portsmouth's free creative technology lab and art studio.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#15073d",
+  "theme_color": "#15073d",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

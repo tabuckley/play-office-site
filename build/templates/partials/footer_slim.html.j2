@@ -1,0 +1,20 @@
+<footer>
+  <div class="footer-links-row">
+    <div class="footer-nav">
+      <a href="{{ prefix }}index.html">Home</a>
+{% if footer_context == 'artist' %}
+      <a href="{{ prefix }}index.html#resonate">Resonate artists</a>
+{% else %}
+      <a href="{{ prefix }}journal.html">Journal</a>
+{% endif %}
+      <a href="{{ prefix }}gallery.html">Gallery</a>
+    </div>
+    <div class="footer-legal">
+      <span class="footer-legal-label">Legal Pages</span>
+      <a href="{{ prefix }}terms-conditions.html">Terms and conditions</a>
+      <a href="{{ prefix }}privacy-policy.html">Privacy policy</a>
+      <a href="{{ prefix }}accessibility.html">Accessibility</a>
+    </div>
+    <div class="footer-wordmark">P&#x2736;AY OFFICE</div>
+  </div>
+</footer>

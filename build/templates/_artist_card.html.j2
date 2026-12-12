@@ -1,0 +1,6 @@
+{% macro artist_card(artist) %}
+<a class="artist-card" href="artist/{{ artist.slug }}.html">
+  <img src="{{ artist.photo }}" alt="{{ artist.name }}">
+  <span class="artist-name">{{ artist.name }}</span>
+</a>
+{% endmacro %}

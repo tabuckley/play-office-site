@@ -1,0 +1,11 @@
+{% macro journal_card(post, prefix="", eager=false) %}
+{% set img = post.image or (post.gallery[0] if post.gallery else '') %}
+<li class="jl-item" data-cat="{{ post.category }}">
+  <a class="jl-card" href="{{ prefix }}post/{{ post.slug }}.html">
+    <span class="jl-img">{% if img %}<img src="{{ prefix }}{{ img }}" alt="" {% if eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async" sizes="(max-width: 600px) 90vw, (max-width: 1000px) 45vw, 30vw">{% else %}<span class="jl-img-empty" aria-hidden="true"></span>{% endif %}</span>
+    <span class="jl-meta"><span>{{ 'Workshop' if post.category == 'workshop' else 'News' }}</span><span>{{ post.date.strftime('%b %Y') }}</span></span>
+    <span class="jl-title">{{ post.title }}</span>
+    <span class="jl-desc">{{ post.summary }}</span>
+  </a>
+</li>
+{% endmacro %}

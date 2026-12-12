@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /directions/
+Disallow: /tools/
+Disallow: /build/
+Disallow: /content/
+
+Sitemap: https://www.play-office.com/sitemap.xml

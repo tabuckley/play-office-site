@@ -1,0 +1,14 @@
+{% macro blog_card(post) %}
+<a class="card" href="post/{{ post.slug }}.html">
+{% if post.image %}
+  <img class="card-img" src="{{ post.image }}" alt="{{ post.image_alt }}" loading="lazy">
+{% else %}
+  <div class="card-banner"><span>{{ post.title }}</span></div>
+{% endif %}
+  <div class="card-body">
+    <p class="card-title">{{ post.title }}</p>
+    <p class="card-desc">{{ post.summary }}</p>
+    <span class="card-read">Read More &rarr;</span>
+  </div>
+</a>
+{% endmacro %}

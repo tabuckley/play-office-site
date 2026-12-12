@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page not found | Play Office</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#15073d">
+  <script>
+  /* GitHub Pages shows this page for any address that doesn't exist, at any depth.
+     1. Old Wix addresses search engines may still hold (and trailing-slash or
+        capitalised versions of real ones) go straight to their new page.
+     2. Everything else gets this page, with links that work from any depth: the
+        <base> below points them at the site root (which is /play-office-site/ on
+        the github.io preview, and / on www.play-office.com). */
+  (function () {
+    var p = location.pathname;
+    var base = p.indexOf('/play-office-site/') === 0 ? '/play-office-site/' : '/';
+    var r = decodeURIComponent(p.slice(base.length)).replace(/\/+$/, '').toLowerCase();
+    var pages = { '': '', 'home': '', 'about': '', 'about-us': '', 'donation-thank-you-page': '',
+      'blog': 'journal', 'news': 'journal', 'journal': 'journal',
+      'events': 'programme', 'whats-on': 'programme', 'workshops': 'programme', 'book-online': 'programme', 'programme': 'programme',
+      'gallery': 'gallery', 'impact': 'impact', 'accessibility': 'accessibility', 'accessibility-statement': 'accessibility',
+      'privacy-policy': 'privacy-policy', 'terms-and-conditions': 'terms-conditions', 'terms-conditions': 'terms-conditions',
+      'contact': '#visit', 'visit': '#visit', 'studio': '#studio', 'artists': '#resonate', 'resonate': '#resonate',
+      'equipment': '#equipment', 'library': '#equipment', 'equipment-library': '#equipment', 'kit': '#equipment' };
+    var q = null, first = r.split('/')[0].replace(/\.html?$/, '');
+    if (/^post\/[^\/]+/.test(r)) q = r.match(/^post\/[^\/]+/)[0].replace(/\.html?$/, '');
+    else if (first === 'blog' || first === 'post') q = 'journal';          /* /blog/categories/..., /blog/page/2 */
+    else if (pages.hasOwnProperty(first)) q = pages[first];
+    if (q !== null && base + q !== p) { location.replace(base + q + location.hash); return; }
+    document.write('<base href="' + base + '">');
+  })();
+  </script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="menu.css">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body class="post-page journal-page notfound-page">
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- no top bar: a floating Menu button opens a full-screen menu (script at the end of the page) -->
+<button class="menu-btn" type="button" aria-haspopup="dialog" aria-controls="site-menu"><span class="menu-btn-icon" aria-hidden="true"></span>Menu</button>
+<dialog class="site-menu" id="site-menu" aria-label="Site menu">
+  <div class="site-menu-top">
+    <a href="index.html"><img src="images/brand/logo-animated.svg" alt="Play Office home" class="site-menu-logo" width="2608" height="340"></a>
+    <button class="menu-close" type="button">Close</button>
+  </div>
+  <nav class="site-menu-links" aria-label="Main">
+    <a href="index.html#studio">Studio</a>
+    <a href="index.html#resonate">Artists</a>
+    <a href="programme.html">Programme</a>
+    <a href="journal.html">Journal</a>
+    <a href="index.html#visit">Visit</a>
+  </nav>
+  <div class="site-menu-foot">
+    <div class="smf-col">
+      <h2>Visit</h2>
+      <p>The Old Pay Office<br>Portsmouth Historic Quarter<br>Open studio Fridays, 10am to 5pm</p>
+    </div>
+    <div class="smf-col">
+      <h2>Follow</h2>
+      <p><a href="https://www.instagram.com/_playoffice/" target="_blank" rel="noopener">Instagram @_playoffice</a></p>
+    </div>
+  </div>
+</dialog>
+
+<main id="main">
+<header class="post-head jl-head">
+  <a class="post-logo" href="index.html"><img src="images/brand/logo-animated.svg" alt="Play Office home" width="2608" height="340"></a>
+  <h1>Page not found</h1>
+  <p class="jl-intro">This page has moved or no longer exists. Try one of these instead.</p>
+</header>
+
+<section class="nf-links" aria-label="Where to next">
+  <ul>
+    <li><a href="index.html">Home <span>What Play Office is and how to take part</span></a></li>
+    <li><a href="programme.html">Programme <span>Free workshops and the Friday open studio</span></a></li>
+    <li><a href="journal.html">Journal <span>Workshops, exhibitions and news</span></a></li>
+    <li><a href="index.html#visit">Visit <span>Find The Old Pay Office and get in touch</span></a></li>
+  </ul>
+</section>
+
+<section class="jl" aria-label="Latest from the Journal">
+  <ul class="jl-grid">
+<li class="jl-item" data-cat="news">
+  <a class="jl-card" href="post/resonate-ii-touring-open-studio-xr-and-heritage.html">
+    <span class="jl-img"><img src="images/blog/resonate-ii-touring-open-studio-xr-and-heritage/01.jpg" alt="" loading="lazy" width="1440" height="960"></span>
+    <span class="jl-meta"><span>News</span><span>Nov 2025</span></span>
+    <span class="jl-title">Resonate (ii): Touring Open Studio: XR and Heritage</span>
+    <span class="jl-desc">Play Office travels to Cairo to present Resonate II at Medrar for Contemporary Art.</span>
+  </a>
+</li>
+<li class="jl-item" data-cat="news">
+  <a class="jl-card" href="post/altercare-a-worldbuilding-workshop-with-beirut-art-centre.html">
+    <span class="jl-img"><img src="images/blog/altercare-a-worldbuilding-workshop-with-beirut-art-centre/01.jpg" alt="" loading="lazy" width="1181" height="787"></span>
+    <span class="jl-meta"><span>News</span><span>Sep 2025</span></span>
+    <span class="jl-title">AlterCare: A Worldbuilding Workshop with Beirut Art Centre</span>
+    <span class="jl-desc">An XR workshop at Beirut Art Centre exploring ecologies, worldbuilding, and emerging technologies.</span>
+  </a>
+</li>
+<li class="jl-item" data-cat="news">
+  <a class="jl-card" href="post/resonate-ii-hannah-mae-buckingham.html">
+    <span class="jl-img"><img src="images/blog/resonate-ii-hannah-mae-buckingham/01.jpg" alt="" loading="lazy" width="1100" height="782"></span>
+    <span class="jl-meta"><span>News</span><span>Aug 2025</span></span>
+    <span class="jl-title">Resonate (ii): Hannah Mae Buckingham</span>
+    <span class="jl-desc">Hannah Mae Buckingham reflects on her process and the making of her Resonate (ii) work.</span>
+  </a>
+</li>
+  </ul>
+</section>
+</main>
+
+<footer class="h-footer">
+  <div class="hf-cols">
+    <div>
+      <h2>Explore</h2>
+      <ul>
+        <li><a href="index.html#equipment">Equipment library</a></li>
+        <li><a href="index.html#workshops">Workshops</a></li>
+        <li><a href="index.html#resonate">Resonate</a></li>
+        <li><a href="programme.html">Programme</a></li>
+        <li><a href="journal.html">Journal</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="impact.html">Impact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Visit</h2>
+      <p>The Old Pay Office<br>Portsmouth Historic Quarter<br>Portsmouth PO1 3LJ</p>
+      <p>Open studio every Friday, 10am to 5pm</p>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="mailto:Thomas@thomas-buckley.com">Email Thomas</a></li>
+        <li><a href="tel:+447530456839">07530 456839</a></li>
+        <li><a href="https://www.instagram.com/_playoffice/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.eventbrite.co.uk/o/thomas-buckley-74460247543" target="_blank" rel="noopener">Book a free workshop</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Legal</h2>
+      <ul>
+        <li><a href="accessibility.html">Accessibility</a></li>
+        <li><a href="privacy-policy.html">Privacy policy</a></li>
+        <li><a href="terms-conditions.html">Terms and conditions</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="hf-support">
+    <h2>Funded by</h2>
+    <div class="partner-logos partner-funders">
+      <img style="height:48px" src="images/partners/arts-council-england-white.png" alt="Lottery funded. Supported using public funding by Arts Council England" loading="lazy" width="900" height="199">
+      <img style="height:55px" class="logo-svg" src="images/partners/british-council.svg" alt="British Council" loading="lazy" width="108" height="31">
+      <img style="height:55px" class="logo-svg" src="images/partners/portsmouth-city-council.svg" alt="Portsmouth City Council" loading="lazy" width="601" height="176">
+    </div>
+    <h2 class="hf-partners-h">Supported by</h2>
+    <div class="partner-logos">
+      <img style="height:39px" src="images/partners/portsmouth-creates-white.png" alt="Portsmouth Creates" loading="lazy" width="590" height="146">
+      <img style="height:78px" src="images/partners/portsmouth-historic-quarter-white.png" alt="Portsmouth Historic Quarter" loading="lazy" width="900" height="878">
+      <img style="height:64px" src="images/partners/portsmouth-100-white.png" alt="Portsmouth 100, 1926 to 2026" loading="lazy" width="229" height="153">
+      <img style="height:68px" src="images/partners/past-makes-future-white.png" alt="Past Makes Future" loading="lazy" width="245" height="181">
+      <img style="height:48px" src="images/partners/university-of-portsmouth-white.png" alt="University of Portsmouth, Centre for Creative and Immersive XR" loading="lazy" width="726" height="272">
+      <img style="height:84px" src="images/partners/sustainable-conservation-trust-white.png" alt="Sustainable Conservation Trust" loading="lazy" width="684" height="900">
+      <img style="height:58px" src="images/partners/medrar-white.png" alt="Medrar for Contemporary Art" loading="lazy" width="426" height="231">
+      <img style="height:48px" src="images/partners/marsha-white.png" alt="Marsah" loading="lazy" width="184" height="67">
+      <img style="height:84px" src="images/partners/chittagong-university-white.png" alt="University of Chittagong" loading="lazy" width="177" height="250">
+    </div>
+  </div>
+  <img class="hf-logo" src="images/brand/logo-animated.svg" width="1304" height="170" alt="Play Office" loading="lazy">
+  <div class="hf-base">
+    <span>&copy; 2026 Play Office, Portsmouth</span>
+    <a href="#main">Back to top &uarr;</a>
+  </div>
+</footer>
+
+<script src="menu.js"></script>
+</body>
+</html>

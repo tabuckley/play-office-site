@@ -1,0 +1,47 @@
+name: Refresh upcoming events from Eventbrite
+
+on:
+  schedule:
+    # hourly, 11 minutes past -- off-the-hour to avoid GitHub's scheduled-job
+    # pileup; hourly (not daily) so live Eventbrite upcoming events show up
+    # promptly after being created
+    - cron: "11 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r build/requirements.txt
+
+      - name: Pull upcoming events from Eventbrite
+        env:
+          EVENTBRITE_TOKEN: ${{ secrets.EVENTBRITE_TOKEN }}
+        # Eventbrite only. The past-events archive and artist profiles come from a
+        # Google Sheet that is not connected yet (see build/config.yaml); add
+        # ",events,artists" here once those sheet URLs are filled in.
+        run: python build/generate.py --only upcoming
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A -- programme.html index.html
+          if git diff --cached --quiet; then
+            echo "No content changes."
+          else
+            git commit -m "Update upcoming events from Eventbrite"
+            git push
+          fi

@@ -1,0 +1,37 @@
+backend:
+  name: github
+  repo: tabuckley/play-office-site
+  branch: main
+  # GitHub's OAuth flow needs a client_secret exchange, which can't happen
+  # in the browser -- base_url must point at a small proxy that does that
+  # exchange server-side. Deploy one (e.g. ottmartens/decap-cms-github-oauth-provider-cloudflare
+  # on Cloudflare Workers' free tier) and put its URL here. Login will fail
+  # until this is a real URL.
+  base_url: "https://REPLACE_ME.workers.dev"
+
+# Saves land on a branch + open a PR instead of committing straight to main --
+# gives a review/approval step before an employee's post goes live.
+publish_mode: editorial_workflow
+
+# Root-absolute path: renders identically whether the page reading it is at
+# the site root (journal.html) or one level down (post/<slug>.html) -- see
+# resolve_asset() in build/generate.py, which already special-cases any
+# leading '/' as "don't prefix, use as-is".
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "blog"
+    label: "Blog Posts"
+    folder: "content/blog"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "Publish Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false}
+      - {label: "Category", name: "category", widget: "select", options: [{label: "Workshop write-up", value: "workshop"}, {label: "News & events", value: "news"}], default: "news", hint: "Which grid this appears in on the blog listing page."}
+      - {label: "Summary", name: "summary", widget: "text", hint: "Shown on the blog listing card -- keep it to 1-2 sentences."}
+      - {label: "Featured Image", name: "image", widget: "image", required: false, hint: "Optional. Shown on the listing card and at the top of the post."}
+      - {label: "Search title", name: "seo_title", widget: "string", required: false, hint: "Optional. The title Google and link previews show, if better than the main title. Under 46 characters (the site adds ' | Play Office')."}
+      - {label: "Search description", name: "description", widget: "text", required: false, hint: "Optional. The snippet Google shows under the title. 120 to 160 characters. Leave blank to use the Summary."}
+      - {label: "Body", name: "body", widget: "markdown"}

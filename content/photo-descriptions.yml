@@ -1,0 +1,224 @@
+# Descriptions (alt text) for photos on the site, keyed by file path.
+# Screen readers read these aloud, and Google Images uses them. The build
+# (build/generate.py) uses a description when there is one, and falls back to
+# "Photo 3 from <post title>" when there isn't. Describe what's in the photo
+# in one plain sentence; don't start with "Photo of" or "Image of".
+
+# AlterCare: a worldbuilding workshop with Beirut Art Centre
+images/blog/altercare-a-worldbuilding-workshop-with-beirut-art-centre/01.jpg: Participants modelling clay figures around a long table at Beirut Art Centre
+images/blog/altercare-a-worldbuilding-workshop-with-beirut-art-centre/02.jpg: The group gathered in front of a projected presentation at the start of the AlterCare workshop
+images/blog/altercare-a-worldbuilding-workshop-with-beirut-art-centre/04.jpg: A participant in a VR headset working in a 3D scene projected on the wall
+images/blog/altercare-a-worldbuilding-workshop-with-beirut-art-centre/05.jpg: Participants working at a table in front of a large projection screen
+images/blog/altercare-a-worldbuilding-workshop-with-beirut-art-centre/06.jpg: Two participants scanning a small clay figure with a phone
+images/blog/altercare-a-worldbuilding-workshop-with-beirut-art-centre/07.jpg: Group photo of the AlterCare workshop participants at Beirut Art Centre
+images/blog/altercare-a-worldbuilding-workshop-with-beirut-art-centre/08.jpg: A 3D figure animated with AI motion capture on a laptop screen
+images/blog/altercare-a-worldbuilding-workshop-with-beirut-art-centre/09.jpg: An unfinished clay figure on a sheet of plastic
+images/blog/altercare-a-worldbuilding-workshop-with-beirut-art-centre/10.jpg: Hands shaping a clay figure with leaf-like forms
+images/blog/altercare-a-worldbuilding-workshop-with-beirut-art-centre/11.jpg: Close-up of hands pressing textured clay leaves
+images/blog/altercare-a-worldbuilding-workshop-with-beirut-art-centre/12.jpg: A clay creature with a flower-shaped head and spiky arms
+images/blog/altercare-a-worldbuilding-workshop-with-beirut-art-centre/15.jpg: A smiling clay character with a furry textured body
+images/blog/altercare-a-worldbuilding-workshop-with-beirut-art-centre/16.jpg: A clay figure in a long robe being photographed for scanning
+images/blog/altercare-a-worldbuilding-workshop-with-beirut-art-centre/17.jpg: Participants crouching to photograph their clay figures on the floor
+images/blog/altercare-a-worldbuilding-workshop-with-beirut-art-centre/18.jpg: Participants circling a plinth of clay figures with their phones to scan them
+images/blog/altercare-a-worldbuilding-workshop-with-beirut-art-centre/19.jpg: A plinth crowded with finished clay creatures
+images/blog/altercare-a-worldbuilding-workshop-with-beirut-art-centre/20.jpg: Close-up of clay characters made during the workshop
+
+# Bringing Nazar to Cairo
+images/blog/bringing-nazar-to-cairo-celebrating-lara-kobeissi-s-journey-at-d-caf/01.jpg: Poster for Nazar, a virtual reality performance by Lara Kobeissi at Cairo Calling, 7 to 10 November
+images/blog/bringing-nazar-to-cairo-celebrating-lara-kobeissi-s-journey-at-d-caf/02.jpg: Still from Nazar showing a glowing figure wrapped in white tendrils
+images/blog/bringing-nazar-to-cairo-celebrating-lara-kobeissi-s-journey-at-d-caf/03.jpg: A visitor in a VR headset under blue light as hands reach in around them during Nazar
+
+# Clay, photogrammetry and animation
+images/blog/clay-photogrammetry-animation.jpg: A workshop leader showing a scanned clay figure on a large screen in the studio
+images/blog/clay-photogrammetry-animation/01.jpg: Workshop participants proudly holding up the clay figures they made
+images/blog/clay-photogrammetry-animation/02.jpg: A clay figure turned into a 3D model with photogrammetry
+images/blog/clay-photogrammetry-animation/03.jpg: Participants working at tables under the Play Office sign in the studio
+images/blog/clay-photogrammetry-animation/04.jpg: A phone showing a 3D scan of a clay figure
+images/blog/clay-photogrammetry-animation/05.jpg: Participants on laptops around the tables in the arched studio
+images/blog/clay-photogrammetry-animation/06.jpg: A participant holding up a small clay figure by the studio's blue doors
+images/blog/clay-photogrammetry-animation/07.jpg: Participants animating their scanned figures on laptops
+images/blog/clay-photogrammetry-animation/08.jpg: A standing clay figure drying on the workshop table
+images/blog/clay-photogrammetry-animation/09.jpg: A clay figure perched on a brick wall outside the studio
+
+# In Touch, In Ruin at Aspex
+images/blog/in-touch-in-ruin-aspex/01.jpg: A golden projection glowing across a wide screen in the darkened gallery
+images/blog/in-touch-in-ruin-aspex/02.jpg: A visitor lying on a low bed under warm light inside the installation
+images/blog/in-touch-in-ruin-aspex/03.jpg: The three exhibiting artists in front of the In Touch, In Ruin title wall
+images/blog/in-touch-in-ruin-aspex/04.jpg: Speakers at the opening night in front of the exhibition title wall
+images/blog/in-touch-in-ruin-aspex/05.jpg: A cracked ceramic head trailing black cables
+images/blog/in-touch-in-ruin-aspex/06.jpg: A glowing orange sculptural object in a dark room
+
+# Past Makes Future 2025 (event)
+images/blog/past-makes-future-2025/01.jpg: Audience members listening intently at Past Makes Future 2025
+images/blog/past-makes-future-2025/02.jpg: A large portrait projected above the crowd at Past Makes Future
+images/blog/past-makes-future-2025/03.jpg: A speaker at a clear lectern on the Past Makes Future stage
+
+# Resonate II touring open studio
+images/blog/resonate-ii-touring-open-studio-xr-and-heritage/01.jpg: Visitors talking by the window at the Resonate II open studio, with the city lit up outside
+images/blog/resonate-ii-touring-open-studio-xr-and-heritage/02.jpg: Visitors exploring the Resonate II works around the open studio room
+images/blog/resonate-ii-touring-open-studio-xr-and-heritage/03.jpg: A visitor looking at a dark textile print above a small lit sculpture
+images/blog/resonate-ii-touring-open-studio-xr-and-heritage/04.jpg: A visitor's hand raised in front of a glowing turquoise projection of a whale
+
+# SXSW: sharing Play Office with Austin, Texas
+images/blog/sxsw-sharing-play-office-with-austin-texas.jpg: Smiling at a busy SXSW evening event in Austin
+images/blog/sxsw-sharing-play-office-with-austin-texas/01.jpg: A group on stage in front of a bright patterned backdrop at SXSW
+images/blog/sxsw-sharing-play-office-with-austin-texas/02.jpg: A group of delegates with SXSW lanyards against a pale wall
+images/blog/sxsw-sharing-play-office-with-austin-texas/03.jpg: A tiny figure with arms raised beneath a huge orange and blue mural
+images/blog/sxsw-sharing-play-office-with-austin-texas/04.jpg: A selfie in front of the SXSW 2025 screen
+images/blog/sxsw-sharing-play-office-with-austin-texas/05.jpg: A SXSW 2025 platinum badge and lanyard on a wooden table
+images/blog/sxsw-sharing-play-office-with-austin-texas/06.jpg: A crowd in hazy pink and blue light at a SXSW party
+images/blog/sxsw-sharing-play-office-with-austin-texas/07.jpg: A glowing neon sign at night in Austin
+
+# Resonate II: Hannah Mae Buckingham
+images/blog/resonate-ii-hannah-mae-buckingham/01.jpg: Salt marsh mud with shells and objects pressed into it
+images/blog/resonate-ii-hannah-mae-buckingham/02.jpg: A sound editing timeline with layered audio clips
+images/blog/resonate-ii-hannah-mae-buckingham/03.jpg: Close-up of a hand-knotted silk net
+images/blog/resonate-ii-hannah-mae-buckingham/04.jpg: A mind map of ideas for the salt, silt, silk installation
+images/blog/resonate-ii-hannah-mae-buckingham/05.jpg: A net's shadow falling across a pale wall in sunlight
+images/blog/resonate-ii-hannah-mae-buckingham/06.jpg: A grid of process photos showing fibres, shadows and a stuffed cushion
+images/blog/resonate-ii-hannah-mae-buckingham/07.jpg: The artist knotting a large net at a table
+images/blog/resonate-ii-hannah-mae-buckingham/08.jpg: A net stretched over a cushion and tied with dark fabric strips
+images/blog/resonate-ii-hannah-mae-buckingham/09.jpg: A pale cushion bound with dark cord on a light table
+
+# Resonate I exhibition at Treadgolds
+images/blog/resonate-i/01.jpg: The Resonate introduction panel hanging in the brick hall at Treadgolds
+images/blog/resonate-i/02.jpg: A video of a glowing hillside on screens beside a painted cabinet and blue cables
+images/blog/resonate-i/03.jpg: Archive photos of Victorian women projected onto old newspaper and cloth
+images/blog/resonate-i/04.jpg: A visitor holding up a phone to see an augmented reality artwork
+images/blog/resonate-i/05.jpg: A film playing on a large screen beside a cabinet of collected objects
+images/blog/resonate-i/06.jpg: Old photographs and a wooden box scattered on the gallery floor
+images/blog/resonate-i/07.jpg: Ceramic pieces pinned to brown paper on a brick wall
+images/blog/resonate-i/08.jpg: A tablet on a stand showing a virtual sculpture placed in the hall
+images/blog/resonate-i/09.jpg: A phone showing a tentacled creature appearing in a visitor's hand in augmented reality
+images/blog/resonate-i/10.jpg: An old telephone and a crate of pine cones on the gallery floor
+images/blog/resonate-i/11.jpg: A visitor watching an augmented reality tree grow from their open hand
+images/blog/resonate-i/12.jpg: A screen on the floor in front of a painted cabinet, surrounded by blue cables
+
+# Open Brush modelling workshop
+images/blog/open-brush-modelling-with-tom-ward.jpg: Two participants talking over a laptop by the studio window
+images/blog/open-brush-modelling-with-tom-ward/03.jpg: A VR headset and controllers on a wooden workbench
+images/blog/open-brush-modelling-with-tom-ward/06.jpg: A participant trying on a VR headset in the arched studio
+images/blog/open-brush-modelling-with-tom-ward/09.jpg: Participants in VR headsets painting in Open Brush around the studio
+images/blog/open-brush-modelling-with-tom-ward/15.jpg: The workshop leader explaining Open Brush to the group
+images/blog/open-brush-modelling-with-tom-ward/18.jpg: Participants listening during the workshop introduction (black and white)
+images/blog/open-brush-modelling-with-tom-ward/21.jpg: A participant watching a demonstration on screen
+images/blog/open-brush-modelling-with-tom-ward/24.jpg: A participant in a VR headset sculpting in the air with controllers
+images/blog/open-brush-modelling-with-tom-ward/27.jpg: VR headsets and controllers ready for the workshop
+images/blog/open-brush-modelling-with-tom-ward/31.jpg: The studio's kit shelves and worktables
+images/blog/open-brush-modelling-with-tom-ward/34.jpg: A participant leaning in to look closely at a screen
+images/blog/open-brush-modelling-with-tom-ward/37.jpg: Two participants reviewing a 3D painting on a monitor
+images/blog/open-brush-modelling-with-tom-ward/40.jpg: Participants in conversation during a break
+images/blog/open-brush-modelling-with-tom-ward/43.jpg: The workshop leader gesturing as they describe drawing in 3D space
+images/blog/open-brush-modelling-with-tom-ward/46.jpg: Participants painting in VR beside a colourful wall poster
+images/blog/open-brush-modelling-with-tom-ward/49.jpg: A participant waiting their turn by a studio pillar
+images/blog/open-brush-modelling-with-tom-ward/52.jpg: A participant seated in a VR headset in the bright studio
+images/blog/open-brush-modelling-with-tom-ward/55.jpg: A participant concentrating on painting in VR
+images/blog/open-brush-modelling-with-tom-ward/58.jpg: A dried flower arrangement in the studio
+
+# Past Makes Future 2025 (photos)
+images/blog/past-makes-future-2025-1.jpg: A speaker in front of a huge textured artwork projected on stage
+images/blog/past-makes-future-2025-1/01.jpg: A speaker on stage beside a projected artwork and quote
+images/blog/past-makes-future-2025-1/02.jpg: Audience members listening closely in the auditorium
+images/blog/past-makes-future-2025-1/03.jpg: A speaker in front of a word cloud about Portsmouth, place and culture
+images/blog/past-makes-future-2025-1/04.jpg: Audience members beside an installation of white paper forms
+images/blog/past-makes-future-2025-1/05.jpg: A speaker presenting a timeline of 1999 milestones
+images/blog/past-makes-future-2025-1/06.jpg: A speaker in a long coat in front of colourful projected images
+images/blog/past-makes-future-2025-1/07.jpg: A large monochrome face projected above the audience
+images/blog/past-makes-future-2025-1/08.jpg: A speaker pointing to projected nature photographs
+images/blog/past-makes-future-2025-1/09.jpg: The Funding the Future session title on the big screen
+images/blog/past-makes-future-2025-1/10.jpg: Audience members watching a talk in blue light
+images/blog/past-makes-future-2025-1/11.jpg: A speaker at a clear lectern in front of a white wall
+images/blog/past-makes-future-2025-1/12.jpg: The Funding the Future panel introduced to a full room
+images/blog/past-makes-future-2025-1/13.jpg: A speaker at the lectern in a dark auditorium
+images/blog/past-makes-future-2025-1/14.jpg: Audience members looking up at the stage
+images/blog/past-makes-future-2025-1/15.jpg: A collage of portraits of Portsmouth creatives on screen
+images/blog/past-makes-future-2025-1/16.jpg: A speaker presenting a slide about creative hubs across Portsmouth
+images/blog/past-makes-future-2025-1/17.jpg: A speaker at the lectern in front of the Funding the Future title
+
+# Puppetry, XR and theatre making
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder.jpg: Participants warming up together in the studio at the start of the puppetry workshop
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/02.jpg: The workshop leader chatting with a participant (black and white)
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/04.jpg: Crumpled brown paper being shaped into a puppet
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/06.jpg: Hands scrunching brown paper on the floor
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/08.jpg: Participants kneeling on the floor to work a paper puppet together
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/10.jpg: A participant guiding a paper puppet across the floor
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/12.jpg: Several pairs of hands moving a paper puppet along the floor
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/14.jpg: A group crouching low to bring a paper puppet to life
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/16.jpg: Hands around a pile of crumpled paper puppets
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/18.jpg: A participant crouching with a paper puppet in the studio
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/20.jpg: Participants clapping during a group warm-up game
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/22.jpg: Close-up of hands clapping in a rhythm exercise
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/24.jpg: A participant standing with hands clasped (black and white)
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/26.jpg: A participant sharing an idea with the group
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/28.jpg: Participants laughing and applauding
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/30.jpg: Participants talking in small groups between exercises
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/32.jpg: Participants moving around the studio during an exercise
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/34.jpg: The workshop leader smiling in the studio (black and white)
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/36.jpg: The group watching an XR scene on a large monitor
+images/blog/puppetry-xr-theatre-making-with-phoebe-hyder/38.jpg: Participants seated and listening at the end of the session
+
+# Digital sculpting and AR workshop
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore.jpg: Two people standing under the Play Office sign by the studio's plant-filled windows
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/01.jpg: The workshop leader helping a participant at their laptop
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/03.jpg: A participant sculpting a 3D character on a tablet
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/04.jpg: A participant photographing a model on their phone
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/05.jpg: The workshop leader checking a participant's work on a laptop
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/07.jpg: Two participants holding up phones to view their sculptures in augmented reality
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/08.jpg: A participant thinking at the workshop table
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/09.jpg: A participant at a laptop looking across the studio
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/11.jpg: A participant at a laptop among snacks and cables
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/12.jpg: The workshop leader demonstrating on the projector screen
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/13.jpg: Two participants working on a laptop together
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/14.jpg: A participant mid-thought at the busy workshop table
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/16.jpg: A participant sculpting a colourful 3D form on a laptop
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/17.jpg: The workshop leader guiding a participant through the software
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/18.jpg: The workshop leader leaning in to help at a laptop
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/20.jpg: A participant concentrating on their laptop
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/21.jpg: A participant working on a laptop by the window
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/22.jpg: The Play Office sign printed on a hanging banner
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/24.jpg: A visitor standing beneath the Play Office sign
+images/blog/reflecting-on-our-digital-sculpting-ar-workshop-with-livi-wilmore/25.jpg: The repeating Play Office wordmark on a hanging banner
+
+# TouchDesigner projection mapping workshop
+images/blog/touch-designer-projection-mapping.jpg: Two participants at laptops with a projector, in front of a bright mural
+images/blog/touch-designer-projection-mapping/03.jpg: Participants leaning over a laptop to adjust a projection
+images/blog/touch-designer-projection-mapping/06.jpg: Text and shapes projected in blue light onto the studio's arched wall
+images/blog/touch-designer-projection-mapping/09.jpg: A participant at a desk with a laptop and monitor
+images/blog/touch-designer-projection-mapping/12.jpg: A participant looking up from a laptop surrounded by cables
+images/blog/touch-designer-projection-mapping/15.jpg: Two participants setting up a projector on a table
+images/blog/touch-designer-projection-mapping/18.jpg: Participants connecting laptops and cables
+images/blog/touch-designer-projection-mapping/21.jpg: A participant standing in the arched studio (black and white)
+images/blog/touch-designer-projection-mapping/24.jpg: A participant in headphones working at the table
+images/blog/touch-designer-projection-mapping/27.jpg: The whole studio busy with participants at tables
+images/blog/touch-designer-projection-mapping/29.jpg: Participants watching a projection test from their laptops
+images/blog/touch-designer-projection-mapping/32.jpg: Two participants discussing their projection
+images/blog/touch-designer-projection-mapping/35.jpg: A projector and laptop running TouchDesigner
+images/blog/touch-designer-projection-mapping/38.jpg: A projection falling on a white studio wall
+images/blog/touch-designer-projection-mapping/41.jpg: Participants smiling over a working projection
+images/blog/touch-designer-projection-mapping/44.jpg: Two participants watching a projection test
+images/blog/touch-designer-projection-mapping/47.jpg: Participants chatting around the workshop tables
+images/blog/touch-designer-projection-mapping/50.jpg: The long arched studio during the workshop
+images/blog/touch-designer-projection-mapping/53.jpg: A participant studying a laptop screen
+images/blog/touch-designer-projection-mapping/56.jpg: A participant adjusting a projector on the table
+
+# Launch party
+images/blog/we-re-launched-thank-you.jpg: The studio's glass corridor lit with fairy lights on launch night
+images/blog/we-re-launched-thank-you/02.jpg: The Play Office logo glowing on a pink and blue arched wall
+images/blog/we-re-launched-thank-you/03.jpg: A guest trying a VR headset in the busy crowd
+images/blog/we-re-launched-thank-you/05.jpg: Guests chatting under the studio's arched ceiling
+images/blog/we-re-launched-thank-you/06.jpg: A guest by the screen printing presses and posters
+images/blog/we-re-launched-thank-you/08.jpg: A guest looking through photographs laid out on a table
+images/blog/we-re-launched-thank-you/09.jpg: A guest in striking stage make-up arriving at the party
+images/blog/we-re-launched-thank-you/11.jpg: Guests chatting in the studio
+images/blog/we-re-launched-thank-you/13.jpg: Two Play Office biscuits iced in blue
+images/blog/we-re-launched-thank-you/14.jpg: Guests talking near the print table
+images/blog/we-re-launched-thank-you/16.jpg: Guests in conversation in the white studio
+images/blog/we-re-launched-thank-you/17.jpg: A crowd of guests laughing together
+images/blog/we-re-launched-thank-you/19.jpg: A full room listening to the launch speeches
+images/blog/we-re-launched-thank-you/21.jpg: Guests chatting in pink light by a microphone
+images/blog/we-re-launched-thank-you/22.jpg: Guests in conversation at the party
+images/blog/we-re-launched-thank-you/24.jpg: A guest in dramatic make-up beneath the glowing Play Office sign
+images/blog/we-re-launched-thank-you/25.jpg: A guest pulling a screen print
+images/blog/we-re-launched-thank-you/27.jpg: A guest by a wall of notes and drawings
+images/blog/we-re-launched-thank-you/28.jpg: A guest in front of a wall of black and white photographs
+images/blog/we-re-launched-thank-you/30.jpg: Two guests in bold outfits posing together

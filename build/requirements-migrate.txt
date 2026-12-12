@@ -1,0 +1,5 @@
+# Only needed to run migrate_legacy_posts.py once during initial sheet setup.
+# Not used by the ongoing generate.py pipeline -- kept separate from
+# requirements.txt so the CI build stays on its minimal dependency set.
+beautifulsoup4==4.12.3
+markdownify==0.13.1

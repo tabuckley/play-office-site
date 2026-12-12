@@ -1,0 +1,11 @@
+{% macro whatson_event(event) %}
+<li class="wo-event">
+  <p class="wo-when">{{ event.date_display }}</p>
+  <div class="wo-what">
+    <p class="wo-type">{{ event.event_type }}{% if event.location %} &middot; {{ event.location }}{% endif %}</p>
+    <h3>{{ event.title }}</h3>
+    {% if event.description %}<p>{{ event.description }}</p>{% endif %}
+  </div>
+  {% if event.external_url %}<a class="btn btn-filled" href="{{ event.external_url }}" target="_blank" rel="noopener">Book a free place</a>{% endif %}
+</li>
+{% endmacro %}

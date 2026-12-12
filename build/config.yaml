@@ -1,0 +1,28 @@
+# Published-to-web CSV URLs for each tab of the content Google Sheet. Blog
+# posts don't use the sheet anymore -- they're authored via Decap CMS into
+# content/blog/*.md. The sheet now covers the past-events archive and artist
+# profiles only.
+#
+# How to get these URLs, per tab:
+#   1. In Google Sheets: File -> Share -> Publish to web
+#   2. Under "Link", choose the specific sheet/tab (not "Entire Document")
+#   3. Under the format dropdown, choose "Comma-separated values (.csv)"
+#   4. Click Publish, copy the URL it gives you
+#   5. Paste it below, replacing the placeholder
+#
+# These URLs are not secret (anyone with the link can fetch the CSV), so it's
+# fine to commit them here rather than storing them as GitHub Actions secrets.
+sheets:
+  events: "https://docs.google.com/spreadsheets/d/e/REPLACE_ME/pub?gid=0&single=true&output=csv"
+  artist_profiles: "https://docs.google.com/spreadsheets/d/e/REPLACE_ME/pub?gid=0&single=true&output=csv"
+
+# Eventbrite organization ID (not secret -- just an identifier). Find it via
+# GET https://www.eventbriteapi.com/v3/users/me/organizations/ once you have
+# a token. The token itself is NOT stored here -- it's read from the
+# EVENTBRITE_TOKEN environment variable (a GitHub Actions secret in CI).
+eventbrite:
+  organization_id: "1879048031903"
+
+# IANA timezone used to decide whether an event's Date counts as "upcoming"
+# vs "past", and for any "today" comparisons.
+timezone: "Europe/London"

@@ -1,0 +1,12 @@
+<nav>
+  <div class="nav-pills">
+    <a href="{{ prefix }}index.html"{% if active == 'about' %} class="active"{% endif %}>Home</a>
+    <a href="{{ prefix }}index.html#equipment"{% if active == 'equipment' %} class="active"{% endif %}>Equipment library</a>
+    <a href="{{ prefix }}index.html#workshops"{% if active == 'workshops' %} class="active"{% endif %}>Workshops</a>
+    <a href="{{ prefix }}index.html#resonate"{% if active == 'resonate' %} class="active"{% endif %}>Resonate</a>
+    <a href="{{ prefix }}journal.html"{% if active == 'blog' %} class="active"{% endif %}>Journal</a>
+    <a href="{{ prefix }}index.html#resonate"{% if active == 'artists' %} class="active"{% endif %}>Artists</a>
+    <a href="{{ prefix }}index.html#visit"{% if active == 'visit' %} class="active"{% endif %}>Visit</a>
+  </div>
+  <a class="nav-brand" href="{{ prefix }}index.html"><img src="{{ prefix }}logo.gif" alt="Play Office" class="nav-logo"></a>
+</nav>

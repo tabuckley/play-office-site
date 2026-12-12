@@ -1,0 +1,43 @@
+name: Build blog posts
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/blog/**"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r build/requirements.txt
+
+      - name: Generate blog pages
+        run: python build/generate.py --only blog
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          # the blog build also refreshes the sitemap, the RSS feed and every page's
+          # search/sharing head block (build/lib/seo.py)
+          git add -A -- post/ journal.html sitemap.xml blog-feed.xml index.html programme.html impact.html gallery.html accessibility.html privacy-policy.html terms-conditions.html
+          if git diff --cached --quiet; then
+            echo "No content changes."
+          else
+            git commit -m "Update blog pages"
+            git push
+          fi

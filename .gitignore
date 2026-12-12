@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.taste-skill/
+
+# Claude Code and design-skill working files: never publish (.nojekyll would serve them)
+.claude/
+.agents/
+skills-lock.json
+_dbg.html
+_card-*.html
+
+# early design drafts: kept locally, not published
+directions/
