@@ -1,37 +1,67 @@
+# Play Office admin panel (Sveltia CMS), at play-office.com/admin.
+# Saving a post commits it to the repo; .github/workflows/build-blog.yml then
+# rebuilds the post page, the Journal, the sitemap and the feed (about 2 minutes).
+
 backend:
   name: github
   repo: tabuckley/play-office-site
   branch: main
-  # GitHub's OAuth flow needs a client_secret exchange, which can't happen
-  # in the browser -- base_url must point at a small proxy that does that
-  # exchange server-side. Deploy one (e.g. ottmartens/decap-cms-github-oauth-provider-cloudflare
-  # on Cloudflare Workers' free tier) and put its URL here. Login will fail
-  # until this is a real URL.
-  base_url: "https://REPLACE_ME.workers.dev"
+  # The small Cloudflare Worker that handles "Sign in with GitHub".
+  # Replace with your worker's address once it's deployed (see admin/README.md).
+  base_url: https://REPLACE-WITH-YOUR-WORKER.workers.dev
+  # the repo is public, so ask GitHub only for the access needed to save posts
+  auth_scope: public_repo
 
-# Saves land on a branch + open a PR instead of committing straight to main --
-# gives a review/approval step before an employee's post goes live.
-publish_mode: editorial_workflow
+site_url: https://www.play-office.com
+display_url: https://www.play-office.com
+logo_url: /icon-192.png
 
-# Root-absolute path: renders identically whether the page reading it is at
-# the site root (journal.html) or one level down (post/<slug>.html) -- see
-# resolve_asset() in build/generate.py, which already special-cases any
-# leading '/' as "don't prefix, use as-is".
-media_folder: "images/uploads"
-public_folder: "/images/uploads"
+# Photos uploaded in the panel go here. Big phone photos are shrunk and
+# converted to WebP as they're uploaded, so the site stays fast.
+media_folder: images/uploads
+public_folder: /images/uploads
+media_libraries:
+  default:
+    config:
+      max_file_size: 25000000
+      transformations:
+        raster_image:
+          format: webp
+          quality: 82
+          width: 2400
+          height: 2400
 
 collections:
-  - name: "blog"
-    label: "Blog Posts"
-    folder: "content/blog"
+  - name: blog
+    label: Journal posts
+    label_singular: Journal post
+    description: Workshops, exhibitions and news. Saving publishes the post (unless Draft is on).
+    folder: content/blog
     create: true
     slug: "{{slug}}"
+    sortable_fields: [date, title]
+    summary: "{{title}} ({{date}})"
     fields:
-      - {label: "Title", name: "title", widget: "string"}
-      - {label: "Publish Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false}
-      - {label: "Category", name: "category", widget: "select", options: [{label: "Workshop write-up", value: "workshop"}, {label: "News & events", value: "news"}], default: "news", hint: "Which grid this appears in on the blog listing page."}
-      - {label: "Summary", name: "summary", widget: "text", hint: "Shown on the blog listing card -- keep it to 1-2 sentences."}
-      - {label: "Featured Image", name: "image", widget: "image", required: false, hint: "Optional. Shown on the listing card and at the top of the post."}
-      - {label: "Search title", name: "seo_title", widget: "string", required: false, hint: "Optional. The title Google and link previews show, if better than the main title. Under 46 characters (the site adds ' | Play Office')."}
-      - {label: "Search description", name: "description", widget: "text", required: false, hint: "Optional. The snippet Google shows under the title. 120 to 160 characters. Leave blank to use the Summary."}
-      - {label: "Body", name: "body", widget: "markdown"}
+      - {label: Title, name: title, widget: string}
+      - {label: Date, name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false}
+      - label: Type
+        name: category
+        widget: select
+        default: workshop
+        options:
+          - {label: Workshop, value: workshop}
+          - {label: News, value: news}
+      - {label: Summary, name: summary, widget: text, hint: "One or two sentences. Shown on the Journal cards."}
+      - {label: Draft, name: draft, widget: boolean, default: false, required: false, hint: "Switch on to save without publishing."}
+      - {label: Cover photo, name: image, widget: image, required: false, hint: "The main photo. Shown on the Journal card and first in the gallery."}
+      - label: Gallery photos
+        name: gallery
+        widget: list
+        required: false
+        hint: "Up to 20 photos in total. Add a short description of each one for screen readers and Google."
+        fields:
+          - {label: Photo, name: image, widget: image}
+          - {label: Description, name: description, widget: string, required: false, hint: "For example: Participants scanning clay figures with their phones"}
+      - {label: Text, name: body, widget: markdown, hint: "The first paragraph is shown large, so make it a strong opening line."}
+      - {label: Search title, name: seo_title, widget: string, required: false, hint: "Optional. The title Google shows, if better than the main title. Under 46 characters."}
+      - {label: Search description, name: description, widget: text, required: false, hint: "Optional. The snippet Google shows, 120 to 160 characters. Leave blank to use the Summary."}

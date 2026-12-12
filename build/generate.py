@@ -82,6 +82,7 @@ class BlogPost:
     gallery: list
     seo_title: str = ""        # optional frontmatter `seo_title`: the browser-tab/search title, if better than `title`
     seo_description: str = ""  # optional frontmatter `description`: the search snippet, if better than `summary`
+    photo_alts: dict | None = None  # descriptions typed into the admin panel, keyed by image path
 
 
 @dataclass
@@ -155,6 +156,10 @@ def build_blog_posts(records: list[dict], errors: list[str]) -> list[BlogPost]:
             f"images/blog/{slug}/{f.name}" for f in gdir.iterdir()
             if f.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp")
         ) if gdir.is_dir() else []
+        # plus any photos added in the admin panel (frontmatter `gallery`)
+        extra = record.get("gallery") or []
+        gallery += [path for path, _ in extra if path not in gallery and path != image]
+        photo_alts = {path: desc for path, desc in extra if desc}
         if not image and gallery:
             image, gallery = gallery[0], gallery[1:]
         posts.append(BlogPost(
@@ -170,6 +175,7 @@ def build_blog_posts(records: list[dict], errors: list[str]) -> list[BlogPost]:
             gallery=gallery,
             seo_title=esc((record.get("seo_title") or "").strip()),
             seo_description=esc((record.get("description") or "").strip()),
+            photo_alts=photo_alts,
         ))
     return posts
 
@@ -444,7 +450,8 @@ def render_posts(env: Environment, posts: list[BlogPost], dry_run: bool, changed
             image=resolve_asset(post.image, "../"), image_alt=post.image_alt, body_html=post.body_html,
             # no cover on the post page itself: the cover leads the gallery instead
             gallery=[resolve_asset(g, "../") for g in gallery],
-            gallery_alts=[descriptions.get(photo_key(g), "") for g in gallery],
+            gallery_alts=[(post.photo_alts or {}).get(photo_key(g)) or descriptions.get(photo_key(g), "")
+                          for g in gallery],
         )
         write_if_changed(REPO_ROOT / "post" / f"{post.slug}.html", out, dry_run, changed)
     delete_stale_generated(REPO_ROOT / "post", kept_slugs, dry_run, changed)

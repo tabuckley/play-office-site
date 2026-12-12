@@ -5,6 +5,9 @@ on:
     branches: [main]
     paths:
       - "content/blog/**"
+      - "content/photo-descriptions.yml"
+      - "images/blog/**"
+      - "images/uploads/**"
   workflow_dispatch: {}
 
 permissions:

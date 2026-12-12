@@ -24,6 +24,26 @@ def _coerce_date(value) -> str:
     return str(value)
 
 
+def _clean_path(value) -> str:
+    """The admin panel writes '/images/uploads/x.jpg'; the site stores paths
+    root-relative ('images/...'), so drop the leading slash."""
+    return str(value or "").strip().lstrip("/")
+
+
+def _gallery(value) -> list[tuple[str, str]]:
+    """Frontmatter `gallery`: a list of image paths, or of
+    {image, description} items. Returns [(path, description), ...]."""
+    out = []
+    for item in value or []:
+        if isinstance(item, dict):
+            path, desc = _clean_path(item.get("image")), str(item.get("description") or "").strip()
+        else:
+            path, desc = _clean_path(item), ""
+        if path:
+            out.append((path, desc))
+    return out
+
+
 def read_posts(content_dir: Path) -> list[dict]:
     posts = []
     for path in sorted(content_dir.glob("*.md")):
@@ -38,16 +58,20 @@ def read_posts(content_dir: Path) -> list[dict]:
             continue
 
         fm = yaml.safe_load(fm_text) or {}
+        if fm.get("draft") is True:   # the admin panel's "Draft" switch: not published yet
+            continue
         posts.append({
             "slug": path.stem,
             "title": str(fm.get("title", "")).strip(),
             "date": _coerce_date(fm.get("date", "")),
             "category": str(fm.get("category", "")).strip() or "news",
             "summary": str(fm.get("summary", "")).strip(),
-            "image": str(fm.get("image", "")).strip(),
+            "image": _clean_path(fm.get("image", "")),
             # optional, for search engines and link previews (see build/lib/seo.py)
             "seo_title": str(fm.get("seo_title", "") or "").strip(),
             "description": str(fm.get("description", "") or "").strip(),
             "body": body.strip(),
+            # optional, from the admin panel: extra photos, each with an optional description
+            "gallery": _gallery(fm.get("gallery")),
         })
     return posts
