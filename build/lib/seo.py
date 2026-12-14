@@ -30,6 +30,7 @@ BLOG_ID = f"{SITE_URL}/journal#blog"
 
 INSTAGRAM = "https://www.instagram.com/_playoffice/"
 EVENTBRITE = "https://www.eventbrite.co.uk/o/thomas-buckley-74460247543"
+GOOGLE_PROFILE = "https://maps.app.goo.gl/qPWGm58zSCJQGkUg9"   # the Google Business Profile
 
 ADDRESS = {
     "@type": "PostalAddress",
@@ -62,7 +63,7 @@ def organization() -> dict:
         "telephone": "+44 7530 456839",
         "address": ADDRESS,
         "geo": GEO,
-        "hasMap": "https://www.google.com/maps/search/?api=1&query=The+Old+Pay+Office+Portsmouth+PO1+3LJ",
+        "hasMap": GOOGLE_PROFILE,
         "containedInPlace": {"@type": "Place", "name": "Portsmouth Historic Quarter"},
         "areaServed": {"@type": "City", "name": "Portsmouth"},
         "foundingDate": "2023",
@@ -92,7 +93,7 @@ def organization() -> dict:
             {"@type": "Organization", "name": "British Council", "url": "https://www.britishcouncil.org/"},
             {"@type": "GovernmentOrganization", "name": "Portsmouth City Council", "url": "https://www.portsmouth.gov.uk/"},
         ],
-        "sameAs": [INSTAGRAM, EVENTBRITE],
+        "sameAs": [INSTAGRAM, EVENTBRITE, GOOGLE_PROFILE],
     }
 
 
