@@ -2,12 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.play-office.com/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://www.play-office.com/images/photography/hero-projection.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.play-office.com/journal</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://www.play-office.com/programme</loc>
@@ -52,6 +52,10 @@
   </url>
   <url>
     <loc>https://www.play-office.com/terms-conditions</loc>
+  </url>
+  <url>
+    <loc>https://www.play-office.com/post/test</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://www.play-office.com/post/memory-library-international-workshops</loc>
