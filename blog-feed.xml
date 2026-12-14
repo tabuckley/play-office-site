@@ -5,15 +5,8 @@
     <link>https://www.play-office.com/journal</link>
     <description>Workshops, exhibitions and news from Play Office, Portsmouth.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 21 Nov 2026 09:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.play-office.com/blog-feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>test</title>
-      <link>https://www.play-office.com/post/test</link>
-      <guid>https://www.play-office.com/post/test</guid>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
-      <description>james can now make journal posts</description>
-    </item>
     <item>
       <title>Building international links: four workshops at Memory Library</title>
       <link>https://www.play-office.com/post/memory-library-international-workshops</link>
