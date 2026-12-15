@@ -2,12 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.play-office.com/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <image:image><image:loc>https://www.play-office.com/images/photography/hero-projection.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.play-office.com/journal</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://www.play-office.com/programme</loc>
@@ -52,6 +52,24 @@
   </url>
   <url>
     <loc>https://www.play-office.com/terms-conditions</loc>
+  </url>
+  <url>
+    <loc>https://www.play-office.com/post/harry-payne-my-practice-since-resonate</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image><image:loc>https://www.play-office.com/images/blog/harry-payne-my-practice-since-resonate/01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.play-office.com/images/blog/harry-payne-my-practice-since-resonate/02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.play-office.com/images/blog/harry-payne-my-practice-since-resonate/03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.play-office.com/images/blog/harry-payne-my-practice-since-resonate/04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.play-office.com/images/blog/harry-payne-my-practice-since-resonate/05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.play-office.com/images/blog/harry-payne-my-practice-since-resonate/06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.play-office.com/images/blog/harry-payne-my-practice-since-resonate/07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.play-office.com/images/blog/harry-payne-my-practice-since-resonate/08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.play-office.com/images/blog/harry-payne-my-practice-since-resonate/09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.play-office.com/images/blog/harry-payne-my-practice-since-resonate/10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.play-office.com/images/blog/harry-payne-my-practice-since-resonate/11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.play-office.com/images/blog/harry-payne-my-practice-since-resonate/12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.play-office.com/images/blog/harry-payne-my-practice-since-resonate/13.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.play-office.com/images/blog/harry-payne-my-practice-since-resonate/14.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.play-office.com/post/memory-library-international-workshops</loc>
