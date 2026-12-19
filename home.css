@@ -375,6 +375,43 @@ html:has(body.home) { --nav-h: 0px; }
 .h-num-grid span { display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.07em; line-height: 1.4; color: rgba(21,7,61,0.85); }
 
 
+/* ═══ COMMISSIONS ═══
+   off-white band after the numbers: three projects made for other organisations,
+   each a photo card like the journal's but in navy on off-white */
+.home .h-comm { background: var(--navy); color: #fff; }
+.home main .h-comm h2, .h-comm .h-intro { color: #fff; }
+.h-comm-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1.15fr); gap: clamp(16px, 2vw, 28px); align-items: stretch; }
+.h-comm-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2vw, 28px); }
+.h-comm-card { display: flex; flex-direction: column; gap: 8px; color: #fff; text-decoration: none; height: 100%; }
+.h-comm-img { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--navy); box-shadow: inset 0 0 0 2px var(--off-white); margin-bottom: 6px; }
+.h-comm-img img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s cubic-bezier(.22,1,.36,1); }
+.h-comm-card:hover .h-comm-img img { transform: scale(1.03); }
+.h-comm-img-todo { display: grid; place-items: center; color: var(--off-white); font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; font-size: 0.8rem; }
+.h-comm-meta { display: flex; justify-content: space-between; gap: 12px; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; border-top: 2px solid var(--off-white); padding-top: 10px; }
+.h-comm-title {
+  font-size: clamp(1.3rem, 2vw, 1.8rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; text-transform: uppercase;
+  width: fit-content; padding-bottom: 4px;
+  background: linear-gradient(var(--off-white), var(--off-white)) 0 100% / 0 3px no-repeat;
+  transition: background-size 0.3s cubic-bezier(0.22,1,0.36,1);
+}
+.h-comm-card:hover .h-comm-title, .h-comm-card:focus-visible .h-comm-title { background-size: 100% 3px; }
+.h-comm-desc { font-size: 0.95rem; line-height: 1.45; }
+@media (max-width: 900px) { .h-comm-grid { grid-template-columns: 1fr; gap: clamp(40px, 8vw, 56px); } }
+@media (max-width: 640px) { .h-comm-list { grid-template-columns: 1fr; } .h-comm-img { aspect-ratio: 3 / 2; } }
+@media (prefers-reduced-motion: reduce) { .h-comm-img img, .h-comm-title { transition: none; } }
+/* partner logos: borderless marks like the footer's partner row, drawn off-white
+   through a mask so mixed-colour logos sit as one family on the navy band.
+   Each logo carries its own --h, set by eye so dense and light marks weigh the same */
+.h-comm-logos { display: flex; flex-direction: column; }
+.h-comm-logos h3 { margin: 0 0 clamp(24px, 2.6vw, 36px); padding-top: 10px; border-top: 2px solid var(--off-white); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: #fff; }
+.h-comm-logos ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: clamp(28px, 3vw, 44px) clamp(24px, 3vw, 44px); }
+.h-comm-logos li { display: flex; align-items: center; min-height: 52px; }
+.h-plogo { display: block; width: 100%; height: var(--h, 44px); background: var(--off-white);
+  -webkit-mask: var(--logo) left center / contain no-repeat; mask: var(--logo) left center / contain no-repeat; }
+@media (max-width: 900px) { .h-comm-logos ul { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .h-comm-logos ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } .h-plogo { height: calc(var(--h, 44px) * 0.85); } }
+
+
 /* ═══ JOURNAL ═══
    navy band, horizontal carousel of post cards */
 .home .h-journal { background: var(--navy); color: #fff; }
@@ -406,7 +443,7 @@ html:has(body.home) { --nav-h: 0px; }
 @media (prefers-reduced-motion: reduce) { .jc-card img { transition: none; } }
 
 /* ═══ WHO'S WHO ═══ */
-.home .h-team { background: var(--off-white); color: var(--navy); border-bottom: 2px solid var(--navy); padding-block: clamp(40px, 4.5vw, 72px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: clamp(24px, 4vw, 72px); align-items: center; }
+.home .h-team { background: var(--off-white); color: var(--navy); padding-block: clamp(40px, 4.5vw, 72px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: clamp(24px, 4vw, 72px); align-items: center; }
 .home main .h-team h2 { color: var(--navy); margin: 0; }
 .h-team-head p { margin: 12px 0 0; font-weight: 700; font-size: clamp(1rem, 1.3vw, 1.2rem); max-width: 30ch; }
 .h-team-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 36px); }

@@ -461,7 +461,7 @@ def render_posts(env: Environment, posts: list[BlogPost], dry_run: bool, changed
 
 
 SITE_URL = "https://www.play-office.com"
-STATIC_PAGES = ["index.html", "journal.html", "programme.html", "impact.html", "gallery.html",
+STATIC_PAGES = ["index.html", "journal.html", "programme.html", "impact.html", "commissions.html", "gallery.html",
                 "accessibility.html", "privacy-policy.html", "terms-conditions.html"]
 
 
@@ -478,7 +478,9 @@ def write_sitemap_and_feed(posts: list[BlogPost], dry_run: bool, changed: list[P
                    "gallery.html": sorted(str(p.relative_to(REPO_ROOT)).replace("\\", "/")
                                           for p in (REPO_ROOT / "images" / "gallery").glob("*.jpg")),
                    "impact.html": sorted(str(p.relative_to(REPO_ROOT)).replace("\\", "/")
-                                         for p in (REPO_ROOT / "images" / "photography" / "impact").glob("*.jpg"))}
+                                         for p in (REPO_ROOT / "images" / "photography" / "impact").glob("*.jpg")),
+                   "commissions.html": sorted(str(p.relative_to(REPO_ROOT)).replace("\\", "/")
+                                              for p in (REPO_ROOT / "images" / "photography" / "commissions").rglob("*.jpg"))}
 
     def entry(loc, lastmod=None, images=(), priority=None):
         parts = [f"    <loc>{loc}</loc>"]

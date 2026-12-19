@@ -37,7 +37,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           # the blog build also refreshes the sitemap, the RSS feed and every page's
           # search/sharing head block (build/lib/seo.py)
-          git add -A -- post/ journal.html sitemap.xml blog-feed.xml index.html programme.html impact.html gallery.html accessibility.html privacy-policy.html terms-conditions.html
+          git add -A -- post/ journal.html sitemap.xml blog-feed.xml index.html programme.html impact.html commissions.html gallery.html accessibility.html privacy-policy.html terms-conditions.html
           if git diff --cached --quiet; then
             echo "No content changes."
           else

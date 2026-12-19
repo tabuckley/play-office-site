@@ -217,6 +217,13 @@ STATIC_PAGES = {
         "card": "images/og/impact.jpg", "card_alt": "Play Office Impact",
         "type": "AboutPage", "crumb": "Impact",
     },
+    "commissions.html": {
+        "title": "Commissions: Interactive Installations and Projection | Play Office",
+        "description": ("Play Office designs and builds interactive installations, projection and digital "
+                        "heritage projects for museums, festivals, councils and artists in Portsmouth and beyond."),
+        "card": "images/photography/commissions/littlehampton/_R7A6601.jpg", "card_alt": "Play Office Commissions",
+        "type": "WebPage", "crumb": "Commissions",
+    },
     "gallery.html": {
         "title": "Gallery: Workshops, Exhibitions and Events | Play Office",
         "description": ("Photos from Play Office workshops, exhibitions and events at The Old Pay Office, "
