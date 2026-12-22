@@ -79,7 +79,7 @@
   // Tally's embed script copies this page's address parameters (event_id, workshop, ws,
   // intl, ref) into the form's hidden fields itself; here we only show the workshop name.
   var name = new URLSearchParams(location.search).get('workshop');
-  if (name) document.getElementById('fb-title').textContent = 'How was ' + name + '?';
+  if (name) document.getElementById('fb-title').textContent = 'How was \u2018' + name + '\u2019?';
 })();
 </script>
 <!-- Load Tally's embed script with a plain tag: injecting it from a script leaves the form blank.
