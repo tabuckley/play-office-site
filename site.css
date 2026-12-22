@@ -1647,3 +1647,7 @@ html:has(body.post-page) { --frame-width: 0px; }
 }
 @media (max-width: 520px) { .cm-steps { grid-template-columns: 1fr; } }
 .commissions-page .im-photo-band img { object-position: 50% 20%; }
+
+/* Workshop feedback page (feedback.html): embedded Tally form */
+.fb-form iframe { display: block; border: 0; width: 100%; min-height: 600px; }
+.fb-form .fb-fallback { margin-top: 24px; font-size: 0.95rem; }
